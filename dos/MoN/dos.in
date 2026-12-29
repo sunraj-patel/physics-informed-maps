@@ -1,0 +1,8 @@
+&DOS
+    prefix = 'MoN'
+    outdir = '/scratch/sunraj/MoN/dos_v2/tmp/'
+    fildos = 'MoN.dos'
+    Emin = -25.0
+    Emax = 40.0
+    DeltaE = 0.01
+/

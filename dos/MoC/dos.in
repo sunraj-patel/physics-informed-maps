@@ -1,0 +1,6 @@
+&DOS
+  prefix='MoC'
+  outdir='./tmp/'
+  fildos='MoC.dos'
+  Emin=-60.0, Emax=60.0, DeltaE=0.01
+/

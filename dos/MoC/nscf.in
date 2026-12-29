@@ -1,0 +1,31 @@
+&CONTROL
+    calculation = 'nscf'
+    prefix = 'MoC'
+    outdir = './tmp/'
+    pseudo_dir = '/scratch/sunrajp23/refs_dec2026/pseudo'
+/
+&SYSTEM
+    ibrav = 0
+    nat = 2
+    ntyp = 2
+    ecutwfc = 80
+    ecutrho = 320
+    occupations = 'tetrahedra_opt'
+    nbnd = 20
+/
+&ELECTRONS
+    mixing_beta = 0.3
+    conv_thr = 1.0d-10
+/
+ATOMIC_SPECIES
+Mo  95.940  Mo.pbesol-spn-kjpaw_psl.1.0.0.UPF
+C   12.0107 C.pbesol-n-kjpaw_psl.1.0.0.UPF
+K_POINTS (automatic)
+24 24 24 0 0 0
+CELL_PARAMETERS (angstrom)
+   1.445920609   -2.504407958    0.0
+   1.445920609    2.504407958    0.0
+   0.0            0.0            2.807216625
+ATOMIC_POSITIONS (crystal)
+Mo  0.0000000000  0.0000000000  0.0000000000
+C   0.3333333333  0.6666666667  0.5000000000

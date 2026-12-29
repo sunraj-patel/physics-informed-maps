@@ -1,0 +1,8 @@
+&PROJWFC
+    prefix = 'MoN'
+    outdir = '/scratch/sunraj/MoN/dos_v2/tmp/'
+    filpdos = 'MoN'
+    Emin = -25.0
+    Emax = 40.0
+    DeltaE = 0.01
+/

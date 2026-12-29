@@ -1,0 +1,6 @@
+&PROJWFC
+  prefix='V8N'
+  outdir='/scratch/sunraj/dos_set/V8N/tmp/'
+  filpdos='V8N'
+  Emin=-60.0, Emax=60.0, DeltaE=0.01
+/

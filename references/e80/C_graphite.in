@@ -1,0 +1,23 @@
+&control
+  calculation='scf', prefix='C_graphite', outdir='./tmp_C_graphite', pseudo_dir='/scratch/sunrajp23/refs_dec2026/pseudo',
+  tprnfor=.true., tstress=.true., forc_conv_thr=1.0d-4, etot_conv_thr=1.0d-6 
+/
+&system
+  ibrav=0, nat=4, ntyp=1, ecutwfc=80.0, ecutrho=320.0, occupations='smearing', smearing='mp', degauss=0.02
+/
+&electrons
+  conv_thr=1.0d-9, mixing_beta=0.3
+/
+ATOMIC_SPECIES
+ C 12.011 C.pbesol-n-kjpaw_psl.1.0.0.UPF
+CELL_PARAMETERS angstrom
+ 2.464 0 0
+ -1.232 2.133886594924857 0
+ 0 0 6.711
+ATOMIC_POSITIONS crystal
+ C 0 0 0.25
+ C 0 0 0.75
+ C 0.333333333 0.666666667 0.25
+ C 0.666666667 0.333333333 0.75
+K_POINTS automatic
+ 18 18 6 0 0 0

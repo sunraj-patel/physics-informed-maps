@@ -1,0 +1,2323 @@
+
+     Program PWSCF v.6.8 starts on 17Dec2026 at  0:12: 6 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Serial version
+     186749 MiB available memory on the printing compute node when the environment starts
+
+     Reading input from Nc.in
+
+     Current dimensions of program PWSCF are:
+     Max number of different atomic species (ntypx) = 10
+     Max number of k-points (npk) =  40000
+     Max angular momentum in pseudopotentials (lmaxx) =  4
+     file N.pbesol-n-kjpaw_psl.1.0.0.UPF: wavefunction(s)  2S renormalized
+
+     gamma-point specific algorithms are used
+     Message from routine setup:
+     the system is metallic, specify occupations
+
+     G-vector sticks info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Sum       13117   13117   3289              1127109  1127109  140905
+
+     Using Slab Decomposition
+
+
+
+     bravais-lattice index     =            0
+     lattice parameter (alat)  =      22.6767  a.u.
+     unit-cell volume          =   11661.1220 (a.u.)^3
+     number of atoms/cell      =            1
+     number of atomic types    =            1
+     number of electrons       =         5.00 (up:   4.00, down:   1.00)
+     number of Kohn-Sham states=           16
+     kinetic-energy cutoff     =      80.0000  Ry
+     charge density cutoff     =     320.0000  Ry
+     scf convergence threshold =      1.0E-08
+     mixing beta               =       0.3000
+     number of iterations used =            8  plain     mixing
+     Exchange-correlation= SLA  PW   PSX  PSC
+                           (   1   4  10   8   0   0   0)
+
+     celldm(1)=  22.676713  celldm(2)=   0.000000  celldm(3)=   0.000000
+     celldm(4)=   0.000000  celldm(5)=   0.000000  celldm(6)=   0.000000
+
+     crystal axes: (cart. coord. in units of alat)
+               a(1) = (   1.000000   0.000000   0.000000 )  
+               a(2) = (   0.000000   1.000000   0.000000 )  
+               a(3) = (   0.000000   0.000000   1.000000 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/alat)
+               b(1) = (  1.000000  0.000000  0.000000 )  
+               b(2) = (  0.000000  1.000000  0.000000 )  
+               b(3) = (  0.000000  0.000000  1.000000 )  
+
+
+     PseudoPot. # 1 for N  read from file:
+     /scratch/sunrajp23/refs_dec2026/pseudo/N.pbesol-n-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: 48ecc4ab5d29f7d3bdae09f74cf45e2a
+     Pseudo is Projector augmented-wave + core cor, Zval =  5.0
+     Generated using &quot;atomic&quot; code by A. Dal Corso  v.6.3
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1085 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     atomic species   valence    mass     pseudopotential
+        N              5.00    14.00700     N ( 1.00)
+
+     Starting magnetic structure 
+     atomic species   magnetization
+        N            0.000
+
+     No symmetry found
+
+
+
+   Cartesian axes
+
+     site n.     atom                  positions (alat units)
+         1           N   tau(   1) = (   0.0000000   0.0000000   0.0000000  )
+
+     number of k points=     1
+                       cart. coord. in units 2pi/alat
+        k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   1.0000000
+
+     Dense  grid:   563555 G-vectors     FFT dimensions: ( 135, 135, 135)
+
+     Estimated max dynamical RAM per process >       1.15 GB
+     Generating pointlists ...
+     new r_m :   0.4125 (alat units)  9.3541 (a.u.) for type    1
+
+     Initial potential from superposition of free atoms
+
+     starting charge    4.99999, renormalised to    5.00000
+
+     negative rho (up, down):  6.137E-04 6.137E-04
+     Starting wfcs are    4 randomized atomic wfcs +   12 random wfcs
+
+     total cpu time spent up to now is        7.2 secs
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.00E-02,  avg # of iterations =  6.0
+
+     negative rho (up, down):  1.404E-02 4.641E-02
+
+     total cpu time spent up to now is       39.7 secs
+
+     total energy              =     -27.25768742 Ry
+     estimated scf accuracy    <       0.58236221 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.59 Bohr mag/cell
+
+     iteration #  2     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.00E-02,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.305E-02 3.483E-02
+
+     total cpu time spent up to now is       57.2 secs
+
+     total energy              =     -27.31199153 Ry
+     estimated scf accuracy    <       0.13914751 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.11 Bohr mag/cell
+
+     iteration #  3     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.78E-03,  avg # of iterations =  3.1
+
+     negative rho (up, down):  2.236E-02 5.450E-02
+
+     total cpu time spent up to now is       74.8 secs
+
+     total energy              =     -27.33295639 Ry
+     estimated scf accuracy    <       0.23797385 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.40 Bohr mag/cell
+
+     iteration #  4     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.78E-03,  avg # of iterations =  3.0
+
+     negative rho (up, down):  3.710E-02 9.341E-02
+
+     total cpu time spent up to now is       92.3 secs
+
+     total energy              =     -27.35572390 Ry
+     estimated scf accuracy    <       0.36465228 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.25 Bohr mag/cell
+
+     iteration #  5     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.78E-03,  avg # of iterations =  3.1
+
+     negative rho (up, down):  4.857E-02 1.303E-01
+
+     total cpu time spent up to now is      110.1 secs
+
+     total energy              =     -27.42076752 Ry
+     estimated scf accuracy    <       0.22916235 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.20 Bohr mag/cell
+
+     iteration #  6     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.78E-03,  avg # of iterations =  3.1
+
+     negative rho (up, down):  6.877E-02 1.658E-01
+
+     total cpu time spent up to now is      127.9 secs
+
+     total energy              =     -27.42646861 Ry
+     estimated scf accuracy    <       1.48121122 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.80 Bohr mag/cell
+
+     iteration #  7     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.78E-03,  avg # of iterations =  3.1
+
+     negative rho (up, down):  6.549E-02 1.488E-01
+
+     total cpu time spent up to now is      145.7 secs
+
+     total energy              =     -27.44303922 Ry
+     estimated scf accuracy    <       1.04190787 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.30 Bohr mag/cell
+
+     iteration #  8     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.78E-03,  avg # of iterations =  3.1
+
+     negative rho (up, down):  7.457E-02 1.712E-01
+
+     total cpu time spent up to now is      163.5 secs
+
+     total energy              =     -27.41616145 Ry
+     estimated scf accuracy    <       1.43401425 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.80 Bohr mag/cell
+
+     iteration #  9     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.78E-03,  avg # of iterations =  3.1
+
+     negative rho (up, down):  3.949E-02 8.727E-02
+
+     total cpu time spent up to now is      181.5 secs
+
+     total energy              =     -27.35735236 Ry
+     estimated scf accuracy    <       1.04136428 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.64 Bohr mag/cell
+
+     iteration # 10     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.78E-03,  avg # of iterations =  3.1
+
+     negative rho (up, down):  6.679E-03 6.020E-02
+
+     total cpu time spent up to now is      199.9 secs
+
+     total energy              =     -27.37927155 Ry
+     estimated scf accuracy    <       0.30566950 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.45 Bohr mag/cell
+
+     iteration # 11     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.78E-03,  avg # of iterations =  3.1
+
+     negative rho (up, down):  6.934E-03 5.695E-02
+
+     total cpu time spent up to now is      218.1 secs
+
+     total energy              =     -27.39803710 Ry
+     estimated scf accuracy    <       0.07706962 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.17 Bohr mag/cell
+
+     iteration # 12     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.54E-03,  avg # of iterations =  3.0
+
+     negative rho (up, down):  4.863E-03 6.773E-02
+
+     total cpu time spent up to now is      236.2 secs
+
+     total energy              =     -27.40097740 Ry
+     estimated scf accuracy    <       0.01676707 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.04 Bohr mag/cell
+
+     iteration # 13     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.35E-04,  avg # of iterations =  3.1
+
+     negative rho (up, down):  1.169E-02 3.505E-02
+
+     total cpu time spent up to now is      254.6 secs
+
+     total energy              =     -27.40671738 Ry
+     estimated scf accuracy    <       0.07686653 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration # 14     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.35E-04,  avg # of iterations =  3.1
+
+     negative rho (up, down):  1.422E-02 3.145E-02
+
+     total cpu time spent up to now is      272.7 secs
+
+     total energy              =     -27.39890499 Ry
+     estimated scf accuracy    <       0.09406999 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.16 Bohr mag/cell
+
+     iteration # 15     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.35E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  9.224E-03 3.474E-02
+
+     total cpu time spent up to now is      290.8 secs
+
+     total energy              =     -27.40471572 Ry
+     estimated scf accuracy    <       0.01014160 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration # 16     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.049E-02 3.524E-02
+
+     total cpu time spent up to now is      308.9 secs
+
+     total energy              =     -27.40689186 Ry
+     estimated scf accuracy    <       0.09570151 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.12 Bohr mag/cell
+
+     iteration # 17     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.108E-02 3.684E-02
+
+     total cpu time spent up to now is      327.0 secs
+
+     total energy              =     -27.40182540 Ry
+     estimated scf accuracy    <       0.06932666 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.10 Bohr mag/cell
+
+     iteration # 18     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.201E-02 3.692E-02
+
+     total cpu time spent up to now is      345.2 secs
+
+     total energy              =     -27.40163275 Ry
+     estimated scf accuracy    <       0.03927849 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.06 Bohr mag/cell
+
+     iteration # 19     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.102E-02 3.916E-02
+
+     total cpu time spent up to now is      363.2 secs
+
+     total energy              =     -27.40162186 Ry
+     estimated scf accuracy    <       0.01834419 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.07 Bohr mag/cell
+
+     iteration # 20     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  9.516E-03 4.536E-02
+
+     total cpu time spent up to now is      381.4 secs
+
+     total energy              =     -27.40532206 Ry
+     estimated scf accuracy    <       0.03203034 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.10 Bohr mag/cell
+
+     iteration # 21     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.1
+
+     negative rho (up, down):  6.509E-03 5.145E-02
+
+     total cpu time spent up to now is      399.7 secs
+
+     total energy              =     -27.40290865 Ry
+     estimated scf accuracy    <       0.17754963 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.31 Bohr mag/cell
+
+     iteration # 22     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  5.873E-03 5.150E-02
+
+     total cpu time spent up to now is      417.8 secs
+
+     total energy              =     -27.40042104 Ry
+     estimated scf accuracy    <       0.07731688 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.21 Bohr mag/cell
+
+     iteration # 23     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  4.722E-03 6.988E-02
+
+     total cpu time spent up to now is      436.0 secs
+
+     total energy              =     -27.40390059 Ry
+     estimated scf accuracy    <       0.01942972 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.10 Bohr mag/cell
+
+     iteration # 24     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  4.474E-03 5.381E-02
+
+     total cpu time spent up to now is      454.0 secs
+
+     total energy              =     -27.40788385 Ry
+     estimated scf accuracy    <       0.12251879 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.15 Bohr mag/cell
+
+     iteration # 25     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  6.288E-03 4.874E-02
+
+     total cpu time spent up to now is      472.1 secs
+
+     total energy              =     -27.39744853 Ry
+     estimated scf accuracy    <       0.09670183 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.17 Bohr mag/cell
+
+     iteration # 26     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  6.998E-03 6.001E-02
+
+     total cpu time spent up to now is      490.3 secs
+
+     total energy              =     -27.40131004 Ry
+     estimated scf accuracy    <       0.02187780 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.07 Bohr mag/cell
+
+     iteration # 27     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  6.568E-03 3.857E-02
+
+     total cpu time spent up to now is      508.4 secs
+
+     total energy              =     -27.39780691 Ry
+     estimated scf accuracy    <       0.04197366 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.06 Bohr mag/cell
+
+     iteration # 28     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  5.907E-03 4.702E-02
+
+     total cpu time spent up to now is      526.5 secs
+
+     total energy              =     -27.40116327 Ry
+     estimated scf accuracy    <       0.02831724 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.13 Bohr mag/cell
+
+     iteration # 29     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  6.131E-03 5.914E-02
+
+     total cpu time spent up to now is      544.7 secs
+
+     total energy              =     -27.39831746 Ry
+     estimated scf accuracy    <       0.04706790 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.14 Bohr mag/cell
+
+     iteration # 30     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.1
+
+     negative rho (up, down):  6.182E-03 4.629E-02
+
+     total cpu time spent up to now is      562.9 secs
+
+     total energy              =     -27.39967687 Ry
+     estimated scf accuracy    <       0.03107352 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration # 31     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.1
+
+     negative rho (up, down):  6.659E-03 4.874E-02
+
+     total cpu time spent up to now is      581.4 secs
+
+     total energy              =     -27.40106345 Ry
+     estimated scf accuracy    <       0.06779962 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.18 Bohr mag/cell
+
+     iteration # 32     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  5.819E-03 4.449E-02
+
+     total cpu time spent up to now is      599.4 secs
+
+     total energy              =     -27.40239599 Ry
+     estimated scf accuracy    <       0.01700126 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.07 Bohr mag/cell
+
+     iteration # 33     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  4.840E-03 5.006E-02
+
+     total cpu time spent up to now is      617.5 secs
+
+     total energy              =     -27.40147160 Ry
+     estimated scf accuracy    <       0.03447942 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.14 Bohr mag/cell
+
+     iteration # 34     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  4.973E-03 4.971E-02
+
+     total cpu time spent up to now is      635.5 secs
+
+     total energy              =     -27.40294056 Ry
+     estimated scf accuracy    <       0.01678450 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.08 Bohr mag/cell
+
+     iteration # 35     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  5.038E-03 4.866E-02
+
+     total cpu time spent up to now is      653.5 secs
+
+     total energy              =     -27.40332325 Ry
+     estimated scf accuracy    <       0.01729855 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.07 Bohr mag/cell
+
+     iteration # 36     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  4.750E-03 5.381E-02
+
+     total cpu time spent up to now is      671.4 secs
+
+     total energy              =     -27.40270085 Ry
+     estimated scf accuracy    <       0.02221713 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.08 Bohr mag/cell
+
+     iteration # 37     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  5.247E-03 4.848E-02
+
+     total cpu time spent up to now is      689.5 secs
+
+     total energy              =     -27.40180084 Ry
+     estimated scf accuracy    <       0.03196762 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration # 38     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  4.723E-03 4.771E-02
+
+     total cpu time spent up to now is      707.6 secs
+
+     total energy              =     -27.40390973 Ry
+     estimated scf accuracy    <       0.02180485 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.08 Bohr mag/cell
+
+     iteration # 39     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  3.999E-03 5.550E-02
+
+     total cpu time spent up to now is      725.6 secs
+
+     total energy              =     -27.40087948 Ry
+     estimated scf accuracy    <       0.03177308 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.11 Bohr mag/cell
+
+     iteration # 40     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.017E-02 5.887E-02
+
+     total cpu time spent up to now is      743.8 secs
+
+     total energy              =     -27.40392321 Ry
+     estimated scf accuracy    <       0.02481648 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.04 Bohr mag/cell
+
+     iteration # 41     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.1
+
+     negative rho (up, down):  5.791E-03 4.672E-02
+
+     total cpu time spent up to now is      762.0 secs
+
+     total energy              =     -27.39886503 Ry
+     estimated scf accuracy    <       0.04271725 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.06 Bohr mag/cell
+
+     iteration # 42     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.1
+
+     negative rho (up, down):  5.764E-03 5.082E-02
+
+     total cpu time spent up to now is      780.2 secs
+
+     total energy              =     -27.40130629 Ry
+     estimated scf accuracy    <       0.03912508 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.12 Bohr mag/cell
+
+     iteration # 43     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  4.336E-03 5.157E-02
+
+     total cpu time spent up to now is      798.3 secs
+
+     total energy              =     -27.40260210 Ry
+     estimated scf accuracy    <       0.01543284 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.04 Bohr mag/cell
+
+     iteration # 44     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.905E-02 4.884E-02
+
+     total cpu time spent up to now is      815.9 secs
+
+     total energy              =     -27.39829129 Ry
+     estimated scf accuracy    <       0.01453123 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.04 Bohr mag/cell
+
+     iteration # 45     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.1
+
+     negative rho (up, down):  1.599E-02 4.426E-02
+
+     total cpu time spent up to now is      833.8 secs
+
+     total energy              =     -27.40160695 Ry
+     estimated scf accuracy    <       0.06760897 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.22 Bohr mag/cell
+
+     iteration # 46     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.1
+
+     negative rho (up, down):  5.282E-03 4.708E-02
+
+     total cpu time spent up to now is      851.7 secs
+
+     total energy              =     -27.39900443 Ry
+     estimated scf accuracy    <       0.03970713 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.13 Bohr mag/cell
+
+     iteration # 47     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.1
+
+     negative rho (up, down):  5.870E-03 4.682E-02
+
+     total cpu time spent up to now is      869.6 secs
+
+     total energy              =     -27.40448763 Ry
+     estimated scf accuracy    <       0.03484113 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.10 Bohr mag/cell
+
+     iteration # 48     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  7.093E-03 4.569E-02
+
+     total cpu time spent up to now is      887.3 secs
+
+     total energy              =     -27.40392469 Ry
+     estimated scf accuracy    <       0.03975873 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.11 Bohr mag/cell
+
+     iteration # 49     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.570E-02 4.345E-02
+
+     total cpu time spent up to now is      904.9 secs
+
+     total energy              =     -27.39706763 Ry
+     estimated scf accuracy    <       0.03713605 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.09 Bohr mag/cell
+
+     iteration # 50     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  4.280E-03 5.153E-02
+
+     total cpu time spent up to now is      922.7 secs
+
+     total energy              =     -27.39799208 Ry
+     estimated scf accuracy    <       0.02294618 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.06 Bohr mag/cell
+
+     iteration # 51     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.03E-04,  avg # of iterations =  3.1
+
+     negative rho (up, down):  3.715E-03 5.087E-02
+
+     total cpu time spent up to now is      940.7 secs
+
+     total energy              =     -27.40215127 Ry
+     estimated scf accuracy    <       0.00570188 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.06 Bohr mag/cell
+
+     iteration # 52     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.14E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  4.316E-03 4.935E-02
+
+     total cpu time spent up to now is      958.3 secs
+
+     total energy              =     -27.40258724 Ry
+     estimated scf accuracy    <       0.00830527 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.06 Bohr mag/cell
+
+     iteration # 53     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.14E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  4.980E-03 4.794E-02
+
+     total cpu time spent up to now is      976.2 secs
+
+     total energy              =     -27.40412057 Ry
+     estimated scf accuracy    <       0.01520242 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.08 Bohr mag/cell
+
+     iteration # 54     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.14E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  5.908E-03 4.784E-02
+
+     total cpu time spent up to now is      993.9 secs
+
+     total energy              =     -27.40330872 Ry
+     estimated scf accuracy    <       0.04477007 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.15 Bohr mag/cell
+
+     iteration # 55     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.14E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.780E-03 5.092E-02
+
+     total cpu time spent up to now is     1011.8 secs
+
+     total energy              =     -27.40144748 Ry
+     estimated scf accuracy    <       0.02752805 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.12 Bohr mag/cell
+
+     iteration # 56     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.14E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.388E-03 5.304E-02
+
+     total cpu time spent up to now is     1029.6 secs
+
+     total energy              =     -27.40126255 Ry
+     estimated scf accuracy    <       0.00850292 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.07 Bohr mag/cell
+
+     iteration # 57     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.14E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  5.294E-03 4.565E-02
+
+     total cpu time spent up to now is     1046.7 secs
+
+     total energy              =     -27.40208427 Ry
+     estimated scf accuracy    <       0.00120990 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.04 Bohr mag/cell
+
+     iteration # 58     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.42E-05,  avg # of iterations =  3.1
+
+     negative rho (up, down):  3.693E-03 4.753E-02
+
+     total cpu time spent up to now is     1064.1 secs
+
+     total energy              =     -27.40284125 Ry
+     estimated scf accuracy    <       0.01145178 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration # 59     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.42E-05,  avg # of iterations =  3.1
+
+     negative rho (up, down):  2.071E-03 4.874E-02
+
+     total cpu time spent up to now is     1081.1 secs
+
+     total energy              =     -27.40281888 Ry
+     estimated scf accuracy    <       0.02927632 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.12 Bohr mag/cell
+
+     iteration # 60     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.42E-05,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.019E-03 4.901E-02
+
+     total cpu time spent up to now is     1098.1 secs
+
+     total energy              =     -27.40288091 Ry
+     estimated scf accuracy    <       0.01472715 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.08 Bohr mag/cell
+
+     iteration # 61     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.42E-05,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.926E-03 4.780E-02
+
+     total cpu time spent up to now is     1115.3 secs
+
+     total energy              =     -27.40365415 Ry
+     estimated scf accuracy    <       0.01448594 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.09 Bohr mag/cell
+
+     iteration # 62     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.42E-05,  avg # of iterations =  3.0
+
+     negative rho (up, down):  3.587E-03 4.823E-02
+
+     total cpu time spent up to now is     1132.3 secs
+
+     total energy              =     -27.40353233 Ry
+     estimated scf accuracy    <       0.02772175 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.13 Bohr mag/cell
+
+     iteration # 63     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.42E-05,  avg # of iterations =  3.0
+
+     negative rho (up, down):  3.805E-03 4.932E-02
+
+     total cpu time spent up to now is     1149.7 secs
+
+     total energy              =     -27.40274320 Ry
+     estimated scf accuracy    <       0.02469132 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.11 Bohr mag/cell
+
+     iteration # 64     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.42E-05,  avg # of iterations =  3.0
+
+     negative rho (up, down):  3.788E-03 4.963E-02
+
+     total cpu time spent up to now is     1166.9 secs
+
+     total energy              =     -27.40305227 Ry
+     estimated scf accuracy    <       0.01509632 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.08 Bohr mag/cell
+
+     iteration # 65     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.42E-05,  avg # of iterations =  3.0
+
+     negative rho (up, down):  3.312E-03 5.051E-02
+
+     total cpu time spent up to now is     1184.2 secs
+
+     total energy              =     -27.40215148 Ry
+     estimated scf accuracy    <       0.01613046 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.08 Bohr mag/cell
+
+     iteration # 66     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.42E-05,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.829E-03 5.202E-02
+
+     total cpu time spent up to now is     1201.4 secs
+
+     total energy              =     -27.40144592 Ry
+     estimated scf accuracy    <       0.00667401 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.07 Bohr mag/cell
+
+     iteration # 67     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.42E-05,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.795E-03 5.259E-02
+
+     total cpu time spent up to now is     1218.5 secs
+
+     total energy              =     -27.40190145 Ry
+     estimated scf accuracy    <       0.00175456 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.07 Bohr mag/cell
+
+     iteration # 68     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.42E-05,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.671E-03 5.302E-02
+
+     total cpu time spent up to now is     1235.7 secs
+
+     total energy              =     -27.40226488 Ry
+     estimated scf accuracy    <       0.00214487 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.06 Bohr mag/cell
+
+     iteration # 69     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.42E-05,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.612E-03 5.352E-02
+
+     total cpu time spent up to now is     1252.7 secs
+
+     total energy              =     -27.40292932 Ry
+     estimated scf accuracy    <       0.00721663 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.06 Bohr mag/cell
+
+     iteration # 70     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.42E-05,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.219E-03 5.229E-02
+
+     total cpu time spent up to now is     1269.9 secs
+
+     total energy              =     -27.40065584 Ry
+     estimated scf accuracy    <       0.01532553 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.07 Bohr mag/cell
+
+     iteration # 71     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.42E-05,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.807E-03 5.251E-02
+
+     total cpu time spent up to now is     1287.2 secs
+
+     total energy              =     -27.40184633 Ry
+     estimated scf accuracy    <       0.00073450 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.06 Bohr mag/cell
+
+     iteration # 72     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.47E-05,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.459E-03 5.224E-02
+
+     total cpu time spent up to now is     1304.3 secs
+
+     total energy              =     -27.40172536 Ry
+     estimated scf accuracy    <       0.00120743 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration # 73     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.47E-05,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.458E-03 5.225E-02
+
+     total cpu time spent up to now is     1321.6 secs
+
+     total energy              =     -27.40183816 Ry
+     estimated scf accuracy    <       0.00078696 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.06 Bohr mag/cell
+
+     iteration # 74     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.47E-05,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.666E-03 5.281E-02
+
+     total cpu time spent up to now is     1338.6 secs
+
+     total energy              =     -27.40184111 Ry
+     estimated scf accuracy    <       0.00082826 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.06 Bohr mag/cell
+
+     iteration # 75     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.47E-05,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.534E-03 5.297E-02
+
+     total cpu time spent up to now is     1355.4 secs
+
+     total energy              =     -27.40189928 Ry
+     estimated scf accuracy    <       0.00063227 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.06 Bohr mag/cell
+
+     iteration # 76     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.26E-05,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.551E-03 5.302E-02
+
+     total cpu time spent up to now is     1372.6 secs
+
+     total energy              =     -27.40189869 Ry
+     estimated scf accuracy    <       0.00143271 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.07 Bohr mag/cell
+
+     iteration # 77     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.26E-05,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.476E-03 5.321E-02
+
+     total cpu time spent up to now is     1389.2 secs
+
+     total energy              =     -27.40192157 Ry
+     estimated scf accuracy    <       0.00114042 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.07 Bohr mag/cell
+
+     iteration # 78     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.26E-05,  avg # of iterations =  3.1
+
+     negative rho (up, down):  1.505E-03 5.301E-02
+
+     total cpu time spent up to now is     1406.3 secs
+
+     total energy              =     -27.40201248 Ry
+     estimated scf accuracy    <       0.00070032 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration # 79     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.26E-05,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.474E-03 5.253E-02
+
+     total cpu time spent up to now is     1423.5 secs
+
+     total energy              =     -27.40181592 Ry
+     estimated scf accuracy    <       0.00148850 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.06 Bohr mag/cell
+
+     iteration # 80     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.26E-05,  avg # of iterations =  3.1
+
+     negative rho (up, down):  3.039E-03 5.255E-02
+
+     total cpu time spent up to now is     1440.8 secs
+
+     total energy              =     -27.40184910 Ry
+     estimated scf accuracy    <       0.00122421 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.07 Bohr mag/cell
+
+     iteration # 81     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.26E-05,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.408E-03 5.300E-02
+
+     total cpu time spent up to now is     1458.0 secs
+
+     total energy              =     -27.40189813 Ry
+     estimated scf accuracy    <       0.00133285 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.06 Bohr mag/cell
+
+     iteration # 82     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.26E-05,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.332E-03 5.305E-02
+
+     total cpu time spent up to now is     1474.9 secs
+
+     total energy              =     -27.40189747 Ry
+     estimated scf accuracy    <       0.00082151 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.06 Bohr mag/cell
+
+     iteration # 83     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.26E-05,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.925E-03 5.328E-02
+
+     total cpu time spent up to now is     1492.1 secs
+
+     total energy              =     -27.40182099 Ry
+     estimated scf accuracy    <       0.00064460 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.06 Bohr mag/cell
+
+     iteration # 84     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.26E-05,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.009E-03 5.326E-02
+
+     total cpu time spent up to now is     1509.3 secs
+
+     total energy              =     -27.40185916 Ry
+     estimated scf accuracy    <       0.00011940 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration # 85     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     c_bands:  1 eigenvalues not converged
+     ethr =  2.39E-06,  avg # of iterations =  5.0
+
+     negative rho (up, down):  2.623E-03 5.290E-02
+
+     total cpu time spent up to now is     1534.8 secs
+
+     total energy              =     -27.40187212 Ry
+     estimated scf accuracy    <       0.00014346 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration # 86     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.2
+
+     negative rho (up, down):  2.798E-03 5.282E-02
+
+     total cpu time spent up to now is     1552.5 secs
+
+     total energy              =     -27.40192474 Ry
+     estimated scf accuracy    <       0.00097464 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.06 Bohr mag/cell
+
+     iteration # 87     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.419E-03 5.259E-02
+
+     total cpu time spent up to now is     1569.7 secs
+
+     total energy              =     -27.40184503 Ry
+     estimated scf accuracy    <       0.00109930 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.06 Bohr mag/cell
+
+     iteration # 88     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.1
+
+     negative rho (up, down):  2.076E-03 5.340E-02
+
+     total cpu time spent up to now is     1586.5 secs
+
+     total energy              =     -27.40181620 Ry
+     estimated scf accuracy    <       0.00130756 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.07 Bohr mag/cell
+
+     iteration # 89     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.182E-03 5.259E-02
+
+     total cpu time spent up to now is     1605.4 secs
+
+     total energy              =     -27.40165026 Ry
+     estimated scf accuracy    <       0.00266066 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.04 Bohr mag/cell
+
+     iteration # 90     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.3
+
+     negative rho (up, down):  1.704E-03 5.285E-02
+
+     total cpu time spent up to now is     1623.7 secs
+
+     total energy              =     -27.40173857 Ry
+     estimated scf accuracy    <       0.00182338 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.07 Bohr mag/cell
+
+     iteration # 91     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.1
+
+     negative rho (up, down):  1.718E-03 5.289E-02
+
+     total cpu time spent up to now is     1640.9 secs
+
+     total energy              =     -27.40186471 Ry
+     estimated scf accuracy    <       0.00027355 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration # 92     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.607E-03 5.295E-02
+
+     total cpu time spent up to now is     1657.8 secs
+
+     total energy              =     -27.40186206 Ry
+     estimated scf accuracy    <       0.00025113 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration # 93     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.507E-03 5.298E-02
+
+     total cpu time spent up to now is     1674.8 secs
+
+     total energy              =     -27.40199078 Ry
+     estimated scf accuracy    <       0.00092393 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.06 Bohr mag/cell
+
+     iteration # 94     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.0
+
+     negative rho (up, down):  3.354E-03 5.312E-02
+
+     total cpu time spent up to now is     1692.2 secs
+
+     total energy              =     -27.40169605 Ry
+     estimated scf accuracy    <       0.00125499 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.07 Bohr mag/cell
+
+     iteration # 95     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.9
+
+     negative rho (up, down):  2.823E-03 5.360E-02
+
+     total cpu time spent up to now is     1713.2 secs
+
+     total energy              =     -27.40175893 Ry
+     estimated scf accuracy    <       0.00078547 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration # 96     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.1
+
+     negative rho (up, down):  2.041E-03 5.367E-02
+
+     total cpu time spent up to now is     1730.7 secs
+
+     total energy              =     -27.40194784 Ry
+     estimated scf accuracy    <       0.00141971 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.03 Bohr mag/cell
+
+     iteration # 97     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.1
+
+     negative rho (up, down):  2.306E-03 5.343E-02
+
+     total cpu time spent up to now is     1748.2 secs
+
+     total energy              =     -27.40182149 Ry
+     estimated scf accuracy    <       0.00199783 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.03 Bohr mag/cell
+
+     iteration # 98     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.952E-03 5.344E-02
+
+     total cpu time spent up to now is     1765.4 secs
+
+     total energy              =     -27.40185721 Ry
+     estimated scf accuracy    <       0.00049580 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.04 Bohr mag/cell
+
+     iteration # 99     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.509E-03 5.318E-02
+
+     total cpu time spent up to now is     1782.5 secs
+
+     total energy              =     -27.40181806 Ry
+     estimated scf accuracy    <       0.00049005 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.04 Bohr mag/cell
+
+     iteration #100     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.2
+
+     negative rho (up, down):  1.648E-03 5.303E-02
+
+     total cpu time spent up to now is     1799.9 secs
+
+     total energy              =     -27.40193046 Ry
+     estimated scf accuracy    <       0.00017654 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #101     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.2
+
+     negative rho (up, down):  1.874E-03 5.304E-02
+
+     total cpu time spent up to now is     1817.3 secs
+
+     total energy              =     -27.40201096 Ry
+     estimated scf accuracy    <       0.00245731 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #102     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.709E-03 5.323E-02
+
+     total cpu time spent up to now is     1834.0 secs
+
+     total energy              =     -27.40201714 Ry
+     estimated scf accuracy    <       0.00281038 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #103     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.620E-03 5.315E-02
+
+     total cpu time spent up to now is     1850.6 secs
+
+     total energy              =     -27.40168432 Ry
+     estimated scf accuracy    <       0.00472428 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #104     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.2
+
+     negative rho (up, down):  6.646E-03 5.280E-02
+
+     total cpu time spent up to now is     1867.4 secs
+
+     total energy              =     -27.40156081 Ry
+     estimated scf accuracy    <       0.00023675 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #105     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     c_bands:  1 eigenvalues not converged
+     ethr =  2.39E-06,  avg # of iterations =  4.9
+
+     negative rho (up, down):  1.583E-03 5.313E-02
+
+     total cpu time spent up to now is     1891.4 secs
+
+     total energy              =     -27.40124779 Ry
+     estimated scf accuracy    <       0.01504995 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.10 Bohr mag/cell
+
+     iteration #106     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  4.1
+
+     negative rho (up, down):  1.592E-03 5.337E-02
+
+     total cpu time spent up to now is     1912.0 secs
+
+     total energy              =     -27.40187083 Ry
+     estimated scf accuracy    <       0.00055350 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #107     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.1
+
+     negative rho (up, down):  2.235E-03 5.363E-02
+
+     total cpu time spent up to now is     1928.5 secs
+
+     total energy              =     -27.40191132 Ry
+     estimated scf accuracy    <       0.00126406 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.07 Bohr mag/cell
+
+     iteration #108     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.1
+
+     negative rho (up, down):  1.760E-03 5.346E-02
+
+     total cpu time spent up to now is     1945.3 secs
+
+     total energy              =     -27.40190396 Ry
+     estimated scf accuracy    <       0.00107216 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.07 Bohr mag/cell
+
+     iteration #109     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.513E-03 5.332E-02
+
+     total cpu time spent up to now is     1961.8 secs
+
+     total energy              =     -27.40174693 Ry
+     estimated scf accuracy    <       0.00067688 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.06 Bohr mag/cell
+
+     iteration #110     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.1
+
+     negative rho (up, down):  1.983E-03 5.355E-02
+
+     total cpu time spent up to now is     1978.5 secs
+
+     total energy              =     -27.40168694 Ry
+     estimated scf accuracy    <       0.00101727 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #111     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.2
+
+     negative rho (up, down):  1.732E-03 5.345E-02
+
+     total cpu time spent up to now is     1995.7 secs
+
+     total energy              =     -27.40227959 Ry
+     estimated scf accuracy    <       0.00490104 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.09 Bohr mag/cell
+
+     iteration #112     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.785E-03 5.276E-02
+
+     total cpu time spent up to now is     2011.5 secs
+
+     total energy              =     -27.40274918 Ry
+     estimated scf accuracy    <       0.00433496 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.09 Bohr mag/cell
+
+     iteration #113     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.2
+
+     negative rho (up, down):  1.383E-03 5.312E-02
+
+     total cpu time spent up to now is     2028.6 secs
+
+     total energy              =     -27.40171757 Ry
+     estimated scf accuracy    <       0.01319086 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.11 Bohr mag/cell
+
+     iteration #114     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.3
+
+     negative rho (up, down):  5.319E-03 5.351E-02
+
+     total cpu time spent up to now is     2046.3 secs
+
+     total energy              =     -27.40090588 Ry
+     estimated scf accuracy    <       0.00252422 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.08 Bohr mag/cell
+
+     iteration #115     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.9
+
+     negative rho (up, down):  9.081E-03 5.407E-02
+
+     total cpu time spent up to now is     2066.3 secs
+
+     total energy              =     -27.40280957 Ry
+     estimated scf accuracy    <       0.00611301 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.01 Bohr mag/cell
+
+     iteration #116     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.2
+
+     negative rho (up, down):  9.716E-03 5.455E-02
+
+     total cpu time spent up to now is     2083.9 secs
+
+     total energy              =     -27.40330850 Ry
+     estimated scf accuracy    <       0.01742688 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.02 Bohr mag/cell
+
+     iteration #117     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.1
+
+     negative rho (up, down):  2.038E-03 5.346E-02
+
+     total cpu time spent up to now is     2100.5 secs
+
+     total energy              =     -27.40072085 Ry
+     estimated scf accuracy    <       0.01946978 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #118     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.8
+
+     negative rho (up, down):  2.030E-03 5.333E-02
+
+     total cpu time spent up to now is     2120.3 secs
+
+     total energy              =     -27.40226556 Ry
+     estimated scf accuracy    <       0.00433272 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.08 Bohr mag/cell
+
+     iteration #119     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.1
+
+     negative rho (up, down):  1.939E-03 5.335E-02
+
+     total cpu time spent up to now is     2137.2 secs
+
+     total energy              =     -27.40231133 Ry
+     estimated scf accuracy    <       0.00437199 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.08 Bohr mag/cell
+
+     iteration #120     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.000E-03 5.323E-02
+
+     total cpu time spent up to now is     2153.5 secs
+
+     total energy              =     -27.40190153 Ry
+     estimated scf accuracy    <       0.00463074 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.09 Bohr mag/cell
+
+     iteration #121     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.1
+
+     negative rho (up, down):  2.323E-03 5.325E-02
+
+     total cpu time spent up to now is     2170.1 secs
+
+     total energy              =     -27.40174944 Ry
+     estimated scf accuracy    <       0.00343404 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.09 Bohr mag/cell
+
+     iteration #122     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.1
+
+     negative rho (up, down):  2.847E-03 5.325E-02
+
+     total cpu time spent up to now is     2187.0 secs
+
+     total energy              =     -27.40184934 Ry
+     estimated scf accuracy    <       0.00042092 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #123     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.0
+
+     negative rho (up, down):  3.231E-03 5.324E-02
+
+     total cpu time spent up to now is     2202.4 secs
+
+     total energy              =     -27.40182921 Ry
+     estimated scf accuracy    <       0.00063157 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.04 Bohr mag/cell
+
+     iteration #124     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.1
+
+     negative rho (up, down):  2.096E-03 5.302E-02
+
+     total cpu time spent up to now is     2218.2 secs
+
+     total energy              =     -27.40183353 Ry
+     estimated scf accuracy    <       0.00160294 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.03 Bohr mag/cell
+
+     iteration #125     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.1
+
+     negative rho (up, down):  1.461E-03 5.299E-02
+
+     total cpu time spent up to now is     2232.9 secs
+
+     total energy              =     -27.40179845 Ry
+     estimated scf accuracy    <       0.00102677 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.04 Bohr mag/cell
+
+     iteration #126     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.2
+
+     negative rho (up, down):  1.630E-03 5.313E-02
+
+     total cpu time spent up to now is     2249.2 secs
+
+     total energy              =     -27.40185692 Ry
+     estimated scf accuracy    <       0.00016283 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.06 Bohr mag/cell
+
+     iteration #127     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.379E-03 5.305E-02
+
+     total cpu time spent up to now is     2264.2 secs
+
+     total energy              =     -27.40191205 Ry
+     estimated scf accuracy    <       0.00012739 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #128     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.2
+
+     negative rho (up, down):  1.469E-03 5.315E-02
+
+     total cpu time spent up to now is     2280.0 secs
+
+     total energy              =     -27.40183783 Ry
+     estimated scf accuracy    <       0.00066698 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.06 Bohr mag/cell
+
+     iteration #129     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.39E-06,  avg # of iterations =  3.2
+
+     negative rho (up, down):  2.566E-03 5.340E-02
+
+     total cpu time spent up to now is     2296.5 secs
+
+     total energy              =     -27.40176399 Ry
+     estimated scf accuracy    <       0.00009994 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.06 Bohr mag/cell
+
+     iteration #130     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.00E-06,  avg # of iterations =  3.3
+
+     negative rho (up, down):  1.607E-03 5.322E-02
+
+     total cpu time spent up to now is     2312.2 secs
+
+     total energy              =     -27.40168055 Ry
+     estimated scf accuracy    <       0.00187238 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.03 Bohr mag/cell
+
+     iteration #131     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.00E-06,  avg # of iterations =  3.2
+
+     negative rho (up, down):  1.842E-03 5.336E-02
+
+     total cpu time spent up to now is     2328.1 secs
+
+     total energy              =     -27.40184063 Ry
+     estimated scf accuracy    <       0.00013840 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.06 Bohr mag/cell
+
+     iteration #132     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.00E-06,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.647E-03 5.334E-02
+
+     total cpu time spent up to now is     2343.5 secs
+
+     total energy              =     -27.40185283 Ry
+     estimated scf accuracy    <       0.00010003 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #133     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.00E-06,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.594E-03 5.331E-02
+
+     total cpu time spent up to now is     2358.6 secs
+
+     total energy              =     -27.40185420 Ry
+     estimated scf accuracy    <       0.00004152 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #134     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.30E-07,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.546E-03 5.332E-02
+
+     total cpu time spent up to now is     2374.3 secs
+
+     total energy              =     -27.40185348 Ry
+     estimated scf accuracy    <       0.00002740 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #135     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  5.48E-07,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.406E-03 5.323E-02
+
+     total cpu time spent up to now is     2388.9 secs
+
+     total energy              =     -27.40186688 Ry
+     estimated scf accuracy    <       0.00002312 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #136     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.62E-07,  avg # of iterations =  3.1
+
+     negative rho (up, down):  1.493E-03 5.331E-02
+
+     total cpu time spent up to now is     2404.6 secs
+
+     total energy              =     -27.40185263 Ry
+     estimated scf accuracy    <       0.00003671 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #137     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.62E-07,  avg # of iterations =  3.1
+
+     negative rho (up, down):  1.468E-03 5.324E-02
+
+     total cpu time spent up to now is     2420.0 secs
+
+     total energy              =     -27.40186042 Ry
+     estimated scf accuracy    <       0.00001534 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #138     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.07E-07,  avg # of iterations =  3.1
+
+     negative rho (up, down):  1.391E-03 5.324E-02
+
+     total cpu time spent up to now is     2435.0 secs
+
+     total energy              =     -27.40188615 Ry
+     estimated scf accuracy    <       0.00000801 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #139     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.60E-07,  avg # of iterations =  3.1
+
+     negative rho (up, down):  1.476E-03 5.333E-02
+
+     total cpu time spent up to now is     2450.7 secs
+
+     total energy              =     -27.40184530 Ry
+     estimated scf accuracy    <       0.00010633 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #140     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.60E-07,  avg # of iterations =  3.1
+
+     negative rho (up, down):  1.419E-03 5.329E-02
+
+     total cpu time spent up to now is     2465.6 secs
+
+     total energy              =     -27.40186576 Ry
+     estimated scf accuracy    <       0.00000553 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #141     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.11E-07,  avg # of iterations =  3.1
+
+     negative rho (up, down):  1.460E-03 5.332E-02
+
+     total cpu time spent up to now is     2481.3 secs
+
+     total energy              =     -27.40185889 Ry
+     estimated scf accuracy    <       0.00000995 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #142     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.11E-07,  avg # of iterations =  3.1
+
+     negative rho (up, down):  1.453E-03 5.330E-02
+
+     total cpu time spent up to now is     2496.3 secs
+
+     total energy              =     -27.40185704 Ry
+     estimated scf accuracy    <       0.00000628 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #143     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.11E-07,  avg # of iterations =  3.1
+
+     negative rho (up, down):  1.452E-03 5.327E-02
+
+     total cpu time spent up to now is     2511.8 secs
+
+     total energy              =     -27.40185991 Ry
+     estimated scf accuracy    <       0.00000569 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #144     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.11E-07,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.439E-03 5.328E-02
+
+     total cpu time spent up to now is     2527.2 secs
+
+     total energy              =     -27.40186140 Ry
+     estimated scf accuracy    <       0.00001054 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #145     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.11E-07,  avg # of iterations =  3.1
+
+     negative rho (up, down):  1.449E-03 5.329E-02
+
+     total cpu time spent up to now is     2542.4 secs
+
+     total energy              =     -27.40186144 Ry
+     estimated scf accuracy    <       0.00000200 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #146     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.99E-08,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.440E-03 5.330E-02
+
+     total cpu time spent up to now is     2558.1 secs
+
+     total energy              =     -27.40186271 Ry
+     estimated scf accuracy    <       0.00000079 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #147     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.58E-08,  avg # of iterations =  3.1
+
+     negative rho (up, down):  1.444E-03 5.330E-02
+
+     total cpu time spent up to now is     2572.9 secs
+
+     total energy              =     -27.40186197 Ry
+     estimated scf accuracy    <       0.00000063 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #148     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.26E-08,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.443E-03 5.330E-02
+
+     total cpu time spent up to now is     2588.4 secs
+
+     total energy              =     -27.40186222 Ry
+     estimated scf accuracy    <       0.00000004 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #149     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.32E-10,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.443E-03 5.330E-02
+
+     total cpu time spent up to now is     2603.5 secs
+
+     total energy              =     -27.40186237 Ry
+     estimated scf accuracy    <       0.00000001 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     iteration #150     ecut=    80.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.02E-10,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.443E-03 5.329E-02
+
+     Magnetic moment per site  (integrated on atomic sphere of radius R)
+     atom   1 (R=0.413)  charge=  5.0000  magn=  3.0000
+
+     total cpu time spent up to now is     2618.1 secs
+
+     End of self-consistent calculation
+
+ ------ SPIN UP ------------
+
+
+          k = 0.0000 0.0000 0.0000 ( 70453 PWs)   bands (ev):
+
+   -19.6728  -8.1978  -8.1964  -8.1956  -0.5293   0.3859   0.5461   0.5545
+     0.5607   0.6315   0.6387   1.4962   1.5022   1.5024   1.5615   1.6058
+
+ ------ SPIN DOWN ----------
+
+
+          k = 0.0000 0.0000 0.0000 ( 70453 PWs)   bands (ev):
+
+   -15.1175  -3.9563  -3.9385  -3.9326  -0.6081   0.4223   0.4238   0.4526
+     0.4540   0.4653   0.4876   1.4298   1.4405   1.4738   1.4777   1.4980
+
+     highest occupied, lowest unoccupied level (ev):    -8.1956   -3.9563
+
+!    total energy              =     -27.40186137 Ry
+
+     total all-electron energy =      -108.715978 Ry
+     estimated scf accuracy    <          6.9E-09 Ry
+
+     The total energy is the sum of the following terms:
+     one-electron contribution =     -24.72538896 Ry
+     hartree contribution      =      13.42160391 Ry
+     xc contribution           =      -5.36661922 Ry
+     ewald contribution        =      -3.12798576 Ry
+     one-center paw contrib.   =      -7.60347135 Ry
+
+     total magnetization       =     3.00 Bohr mag/cell
+     absolute magnetization    =     3.05 Bohr mag/cell
+
+     convergence has been achieved in 150 iterations
+
+     negative rho (up, down):  1.443E-03 5.329E-02
+
+     Forces acting on atoms (cartesian axes, Ry/au):
+
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+
+     Total force =     0.000000     Total SCF correction =     0.000051
+
+
+     Computing stress (Cartesian axis) and pressure
+
+
+     negative rho (up, down):  1.443E-03 5.329E-02
+          total   stress  (Ry/bohr**3)                   (kbar)     P=       -0.13
+  -0.00000135  -0.00000000  -0.00000007           -0.20       -0.00       -0.01
+  -0.00000000  -0.00000061   0.00000029           -0.00       -0.09        0.04
+  -0.00000007   0.00000029  -0.00000078           -0.01        0.04       -0.11
+
+
+     Writing output data file ./tmp_Nc/Nc.save/
+
+     init_run     :      6.73s CPU      7.10s WALL (       1 calls)
+     electrons    :   2576.84s CPU   2610.91s WALL (       1 calls)
+     forces       :      4.14s CPU      4.22s WALL (       1 calls)
+     stress       :      7.04s CPU      7.32s WALL (       1 calls)
+
+     Called by init_run:
+     wfcinit      :      2.44s CPU      2.46s WALL (       1 calls)
+     potinit      :      3.07s CPU      3.29s WALL (       1 calls)
+     hinit0       :      0.54s CPU      0.57s WALL (       1 calls)
+
+     Called by electrons:
+     c_bands      :   1625.59s CPU   1629.86s WALL (     150 calls)
+     sum_band     :    299.31s CPU    308.29s WALL (     150 calls)
+     v_of_rho     :    462.27s CPU    474.20s WALL (     151 calls)
+     newd         :     71.79s CPU     80.45s WALL (     151 calls)
+     PAW_pot      :     15.06s CPU     15.09s WALL (     151 calls)
+     mix_rho      :     96.98s CPU     97.31s WALL (     150 calls)
+
+     Called by c_bands:
+     init_us_2    :      4.45s CPU      4.46s WALL (     606 calls)
+     rcgdiagg     :   1293.03s CPU   1296.36s WALL (     300 calls)
+     wfcrot       :    330.38s CPU    331.21s WALL (     300 calls)
+
+     Called by *cgdiagg:
+     h_psi        :   1500.55s CPU   1504.29s WALL (   10540 calls)
+     s_psi        :     19.22s CPU     19.31s WALL (   20780 calls)
+
+     Called by h_psi:
+     h_psi:calbec :     23.91s CPU     24.00s WALL (   10540 calls)
+     vloc_psi     :   1458.59s CPU   1462.19s WALL (   10540 calls)
+     add_vuspsi   :     14.68s CPU     14.73s WALL (   10540 calls)
+     hs_1psi      :   1222.32s CPU   1225.39s WALL (   10240 calls)
+     s_1psi       :     23.06s CPU     23.15s WALL (   10240 calls)
+
+     General routines
+     calbec       :     44.91s CPU     45.07s WALL (   21090 calls)
+     fft          :    244.45s CPU    244.98s WALL (    2598 calls)
+     ffts         :     29.48s CPU     29.54s WALL (     300 calls)
+     fftw         :   1406.41s CPU   1409.84s WALL (   27680 calls)
+
+
+     PWSCF        :  43m14.84s CPU  43m49.74s WALL
+
+
+   This run was terminated on:   0:55:55  17Dec2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=
+Note: The following floating-point exceptions are signalling: IEEE_DENORMAL

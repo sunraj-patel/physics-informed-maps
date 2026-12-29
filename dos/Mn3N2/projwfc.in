@@ -1,0 +1,6 @@
+&PROJWFC
+  prefix='Mn3N2'
+  outdir='/scratch/sunraj/dos_set/Mn3N2/tmp/'
+  filpdos='Mn3N2'
+  Emin=-60.0, Emax=60.0, DeltaE=0.01
+/

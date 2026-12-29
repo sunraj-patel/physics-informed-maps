@@ -1,0 +1,19 @@
+&control
+  calculation='scf', prefix='Mn_atom_smear', outdir='./tmp_Mn_atom_smear', pseudo_dir='/scratch/sunrajp23/refs_dec2026/pseudo',
+  tprnfor=.true., tstress=.true., forc_conv_thr=1.0d-4, etot_conv_thr=1.0d-6 
+/
+&system
+  ibrav=0, nat=1, ntyp=1, ecutwfc=70.0, ecutrho=560.0, nspin=2, occupations='smearing', smearing='gaussian', degauss=0.002, tot_magnetization=5, nosym=.true., nbnd=16
+/
+&electrons
+  conv_thr=1.0d-8, mixing_beta=0.1, electron_maxstep=400
+/
+ATOMIC_SPECIES
+ Mn 54.938 Mn.pbesol-spn-kjpaw_psl.0.3.1.UPF
+CELL_PARAMETERS angstrom
+ 15.0 0.0 0.0
+ 0.0 15.5 0.0
+ 0.0 0.0 16.0
+ATOMIC_POSITIONS angstrom
+ Mn 0.0 0.0 0.0
+K_POINTS gamma

@@ -1,0 +1,25 @@
+&control
+  calculation='vc-relax', prefix='Cr_bcc', outdir='./tmp_Cr_bcc', pseudo_dir='/scratch/sunrajp23/refs_dec2026/pseudo',
+  tprnfor=.true., tstress=.true., forc_conv_thr=1.0d-4, etot_conv_thr=1.0d-6 
+/
+&system
+  ibrav=0, nat=1, ntyp=1, ecutwfc=80.0, ecutrho=320.0, occupations='smearing', smearing='mp', degauss=0.02
+/
+&electrons
+  conv_thr=1.0d-9, mixing_beta=0.3
+/
+&ions
+/
+&cell
+  cell_dofree='all', press_conv_thr=0.2
+/
+ATOMIC_SPECIES
+ Cr 51.996 Cr.pbesol-spn-kjpaw_psl.1.0.0.UPF
+CELL_PARAMETERS angstrom
+ -1.425 1.425 1.425
+ 1.425 -1.425 1.425
+ 1.425 1.425 -1.425
+ATOMIC_POSITIONS crystal
+ Cr 0 0 0
+K_POINTS automatic
+ 18 18 18 0 0 0

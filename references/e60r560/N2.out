@@ -1,0 +1,4666 @@
+
+     Program PWSCF v.6.8 starts on 17Dec2026 at  0:12: 6 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Serial version
+     186816 MiB available memory on the printing compute node when the environment starts
+
+     Reading input from N2c.in
+
+     Current dimensions of program PWSCF are:
+     Max number of different atomic species (ntypx) = 10
+     Max number of k-points (npk) =  40000
+     Max angular momentum in pseudopotentials (lmaxx) =  4
+     file N.pbesol-n-kjpaw_psl.1.0.0.UPF: wavefunction(s)  2S renormalized
+
+     gamma-point specific algorithms are used
+
+     G-vector sticks info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Sum       22901    9809   2449              2609847   732287   91623
+
+     Using Slab Decomposition
+
+
+
+     bravais-lattice index     =            0
+     lattice parameter (alat)  =      22.6767  a.u.
+     unit-cell volume          =   11661.1220 (a.u.)^3
+     number of atoms/cell      =            2
+     number of atomic types    =            1
+     number of electrons       =        10.00
+     number of Kohn-Sham states=            5
+     kinetic-energy cutoff     =      60.0000  Ry
+     charge density cutoff     =     560.0000  Ry
+     scf convergence threshold =      1.0E-09
+     mixing beta               =       0.3000
+     number of iterations used =            8  plain     mixing
+     energy convergence thresh.=      1.0E-06
+     force convergence thresh. =      1.0E-04
+     Exchange-correlation= SLA  PW   PSX  PSC
+                           (   1   4  10   8   0   0   0)
+     nstep                     =           50
+
+
+     celldm(1)=  22.676713  celldm(2)=   0.000000  celldm(3)=   0.000000
+     celldm(4)=   0.000000  celldm(5)=   0.000000  celldm(6)=   0.000000
+
+     crystal axes: (cart. coord. in units of alat)
+               a(1) = (   1.000000   0.000000   0.000000 )  
+               a(2) = (   0.000000   1.000000   0.000000 )  
+               a(3) = (   0.000000   0.000000   1.000000 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/alat)
+               b(1) = (  1.000000  0.000000  0.000000 )  
+               b(2) = (  0.000000  1.000000  0.000000 )  
+               b(3) = (  0.000000  0.000000  1.000000 )  
+
+
+     PseudoPot. # 1 for N  read from file:
+     /scratch/sunrajp23/refs_dec2026/pseudo/N.pbesol-n-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: 48ecc4ab5d29f7d3bdae09f74cf45e2a
+     Pseudo is Projector augmented-wave + core cor, Zval =  5.0
+     Generated using &quot;atomic&quot; code by A. Dal Corso  v.6.3
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1085 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     atomic species   valence    mass     pseudopotential
+        N              5.00    14.00700     N ( 1.00)
+
+     No symmetry found
+
+
+
+   Cartesian axes
+
+     site n.     atom                  positions (alat units)
+         1           N   tau(   1) = (   0.0000000   0.0000000   0.0000000  )
+         2           N   tau(   2) = (   0.0916667   0.0000000   0.0000000  )
+
+     number of k points=     1
+                       cart. coord. in units 2pi/alat
+        k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   2.0000000
+
+     Dense  grid:  1304924 G-vectors     FFT dimensions: ( 180, 180, 180)
+
+     Smooth grid:   366144 G-vectors     FFT dimensions: ( 120, 120, 120)
+
+     Estimated max dynamical RAM per process >       1.90 GB
+
+     Initial potential from superposition of free atoms
+
+     starting charge    9.99999, renormalised to   10.00000
+
+     negative rho (up, down):  2.209E-04 0.000E+00
+     Starting wfcs are    8 randomized atomic wfcs
+
+     total cpu time spent up to now is        6.2 secs
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.00E-02,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.582E-02 0.000E+00
+
+     total cpu time spent up to now is       13.9 secs
+
+     total energy              =     -55.57963195 Ry
+     estimated scf accuracy    <       0.34306626 Ry
+
+     iteration #  2     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.822E-01 0.000E+00
+
+     total cpu time spent up to now is       22.5 secs
+
+     total energy              =     -55.54282888 Ry
+     estimated scf accuracy    <       0.10312026 Ry
+
+     iteration #  3     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.03E-03,  avg # of iterations =  4.0
+
+     negative rho (up, down):  2.318E-01 0.000E+00
+
+     total cpu time spent up to now is       31.5 secs
+
+     total energy              =     -55.53126600 Ry
+     estimated scf accuracy    <       0.21183254 Ry
+
+     iteration #  4     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.03E-03,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.205E-01 0.000E+00
+
+     total cpu time spent up to now is       40.2 secs
+
+     total energy              =     -55.55229423 Ry
+     estimated scf accuracy    <       0.03545834 Ry
+
+     iteration #  5     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.55E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.360E-01 0.000E+00
+
+     total cpu time spent up to now is       48.8 secs
+
+     total energy              =     -55.55190425 Ry
+     estimated scf accuracy    <       0.02974542 Ry
+
+     iteration #  6     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.97E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.431E-01 0.000E+00
+
+     total cpu time spent up to now is       57.4 secs
+
+     total energy              =     -55.55159235 Ry
+     estimated scf accuracy    <       0.02830981 Ry
+
+     iteration #  7     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.83E-04,  avg # of iterations =  3.2
+
+     negative rho (up, down):  2.499E-01 0.000E+00
+
+     total cpu time spent up to now is       66.1 secs
+
+     total energy              =     -55.55271008 Ry
+     estimated scf accuracy    <       0.03452326 Ry
+
+     iteration #  8     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.83E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.592E-01 0.000E+00
+
+     total cpu time spent up to now is       74.7 secs
+
+     total energy              =     -55.55091040 Ry
+     estimated scf accuracy    <       0.02984771 Ry
+
+     iteration #  9     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.83E-04,  avg # of iterations =  3.2
+
+     negative rho (up, down):  2.705E-01 0.000E+00
+
+     total cpu time spent up to now is       83.5 secs
+
+     total energy              =     -55.55248599 Ry
+     estimated scf accuracy    <       0.03126001 Ry
+
+     iteration # 10     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.83E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.693E-01 0.000E+00
+
+     total cpu time spent up to now is       92.1 secs
+
+     total energy              =     -55.54280218 Ry
+     estimated scf accuracy    <       0.04231074 Ry
+
+     iteration # 11     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.83E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  3.999E-01 0.000E+00
+
+     total cpu time spent up to now is      101.1 secs
+
+     total energy              =     -55.52463094 Ry
+     estimated scf accuracy    <       0.25441161 Ry
+
+     iteration # 12     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.83E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  4.026E-01 0.000E+00
+
+     total cpu time spent up to now is      110.1 secs
+
+     total energy              =     -55.54364268 Ry
+     estimated scf accuracy    <       0.08049054 Ry
+
+     iteration # 13     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.83E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.899E-01 0.000E+00
+
+     total cpu time spent up to now is      119.0 secs
+
+     total energy              =     -55.54565483 Ry
+     estimated scf accuracy    <       0.11131030 Ry
+
+     iteration # 14     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.83E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  7.567E-01 0.000E+00
+
+     total cpu time spent up to now is      127.8 secs
+
+     total energy              =     -55.49176328 Ry
+     estimated scf accuracy    <       0.09935751 Ry
+
+     iteration # 15     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.83E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  2.748E-01 0.000E+00
+
+     total cpu time spent up to now is      136.9 secs
+
+     total energy              =     -55.53882752 Ry
+     estimated scf accuracy    <       0.41293731 Ry
+
+     iteration # 16     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.83E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  2.672E-01 0.000E+00
+
+     total cpu time spent up to now is      146.0 secs
+
+     total energy              =     -55.54576991 Ry
+     estimated scf accuracy    <       0.10537641 Ry
+
+     iteration # 17     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.83E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.838E-01 0.000E+00
+
+     total cpu time spent up to now is      154.8 secs
+
+     total energy              =     -55.54782756 Ry
+     estimated scf accuracy    <       0.01399529 Ry
+
+     iteration # 18     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.40E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.587E-01 0.000E+00
+
+     total cpu time spent up to now is      163.6 secs
+
+     total energy              =     -55.55135394 Ry
+     estimated scf accuracy    <       0.04932667 Ry
+
+     iteration # 19     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.40E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  3.272E-01 0.000E+00
+
+     total cpu time spent up to now is      172.5 secs
+
+     total energy              =     -55.54026157 Ry
+     estimated scf accuracy    <       0.05685425 Ry
+
+     iteration # 20     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.40E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  3.181E-01 0.000E+00
+
+     total cpu time spent up to now is      181.4 secs
+
+     total energy              =     -55.54474681 Ry
+     estimated scf accuracy    <       0.04298412 Ry
+
+     iteration # 21     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.40E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  3.251E-01 0.000E+00
+
+     total cpu time spent up to now is      190.4 secs
+
+     total energy              =     -55.54962248 Ry
+     estimated scf accuracy    <       0.06332528 Ry
+
+     iteration # 22     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.40E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  3.493E-01 0.000E+00
+
+     total cpu time spent up to now is      199.1 secs
+
+     total energy              =     -55.54713647 Ry
+     estimated scf accuracy    <       0.07598265 Ry
+
+     iteration # 23     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.40E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.067E-01 0.000E+00
+
+     total cpu time spent up to now is      207.9 secs
+
+     total energy              =     -55.55116575 Ry
+     estimated scf accuracy    <       0.06613625 Ry
+
+     iteration # 24     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.40E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  3.211E-01 0.000E+00
+
+     total cpu time spent up to now is      217.1 secs
+
+     total energy              =     -55.55931611 Ry
+     estimated scf accuracy    <       0.12056597 Ry
+
+     iteration # 25     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.40E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  3.397E-01 0.000E+00
+
+     total cpu time spent up to now is      225.7 secs
+
+     total energy              =     -55.53208965 Ry
+     estimated scf accuracy    <       0.10882401 Ry
+
+     iteration # 26     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.40E-04,  avg # of iterations =  4.2
+
+     negative rho (up, down):  2.853E-01 0.000E+00
+
+     total cpu time spent up to now is      234.9 secs
+
+     total energy              =     -55.54896680 Ry
+     estimated scf accuracy    <       0.03804969 Ry
+
+     iteration # 27     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.40E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  2.081E-01 0.000E+00
+
+     total cpu time spent up to now is      243.8 secs
+
+     total energy              =     -55.55020444 Ry
+     estimated scf accuracy    <       0.05151431 Ry
+
+     iteration # 28     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.40E-04,  avg # of iterations =  4.2
+
+     negative rho (up, down):  3.006E-01 0.000E+00
+
+     total cpu time spent up to now is      253.1 secs
+
+     total energy              =     -55.56243361 Ry
+     estimated scf accuracy    <       0.22754816 Ry
+
+     iteration # 29     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.40E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.726E-01 0.000E+00
+
+     total cpu time spent up to now is      261.9 secs
+
+     total energy              =     -55.56161926 Ry
+     estimated scf accuracy    <       0.15487895 Ry
+
+     iteration # 30     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.40E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.995E-01 0.000E+00
+
+     total cpu time spent up to now is      270.8 secs
+
+     total energy              =     -55.53083001 Ry
+     estimated scf accuracy    <       0.16109582 Ry
+
+     iteration # 31     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.40E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  3.010E-01 0.000E+00
+
+     total cpu time spent up to now is      280.0 secs
+
+     total energy              =     -55.54668998 Ry
+     estimated scf accuracy    <       0.04442830 Ry
+
+     iteration # 32     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.40E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  2.965E-01 0.000E+00
+
+     total cpu time spent up to now is      289.0 secs
+
+     total energy              =     -55.54877857 Ry
+     estimated scf accuracy    <       0.04456634 Ry
+
+     iteration # 33     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.40E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  3.263E-01 0.000E+00
+
+     total cpu time spent up to now is      298.2 secs
+
+     total energy              =     -55.54943869 Ry
+     estimated scf accuracy    <       0.13468699 Ry
+
+     iteration # 34     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.40E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  2.936E-01 0.000E+00
+
+     total cpu time spent up to now is      307.1 secs
+
+     total energy              =     -55.55335092 Ry
+     estimated scf accuracy    <       0.04958600 Ry
+
+     iteration # 35     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.40E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.658E-01 0.000E+00
+
+     total cpu time spent up to now is      316.1 secs
+
+     total energy              =     -55.55547348 Ry
+     estimated scf accuracy    <       0.03093656 Ry
+
+     iteration # 36     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.40E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.640E-01 0.000E+00
+
+     total cpu time spent up to now is      324.7 secs
+
+     total energy              =     -55.55630671 Ry
+     estimated scf accuracy    <       0.03010053 Ry
+
+     iteration # 37     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.40E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.883E-01 0.000E+00
+
+     total cpu time spent up to now is      333.6 secs
+
+     total energy              =     -55.55332629 Ry
+     estimated scf accuracy    <       0.05549435 Ry
+
+     iteration # 38     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.40E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.772E-01 0.000E+00
+
+     total cpu time spent up to now is      342.4 secs
+
+     total energy              =     -55.55224699 Ry
+     estimated scf accuracy    <       0.02280278 Ry
+
+     iteration # 39     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.40E-04,  avg # of iterations =  3.2
+
+     negative rho (up, down):  2.422E-01 0.000E+00
+
+     total cpu time spent up to now is      351.1 secs
+
+     total energy              =     -55.55353246 Ry
+     estimated scf accuracy    <       0.00419246 Ry
+
+     iteration # 40     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.19E-05,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.966E-01 0.000E+00
+
+     total cpu time spent up to now is      359.9 secs
+
+     total energy              =     -55.55562728 Ry
+     estimated scf accuracy    <       0.00059932 Ry
+
+     iteration # 41     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  5.99E-06,  avg # of iterations =  3.2
+
+     negative rho (up, down):  1.684E-01 0.000E+00
+
+     total cpu time spent up to now is      368.5 secs
+
+     total energy              =     -55.55671800 Ry
+     estimated scf accuracy    <       0.00025118 Ry
+
+     iteration # 42     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  3.6
+
+     negative rho (up, down):  1.469E-01 0.000E+00
+
+     total cpu time spent up to now is      377.2 secs
+
+     total energy              =     -55.55724894 Ry
+     estimated scf accuracy    <       0.00072807 Ry
+
+     iteration # 43     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  3.6
+
+     negative rho (up, down):  1.361E-01 0.000E+00
+
+     total cpu time spent up to now is      385.9 secs
+
+     total energy              =     -55.55763244 Ry
+     estimated scf accuracy    <       0.00025109 Ry
+
+     iteration # 44     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  4.2
+
+     negative rho (up, down):  1.306E-01 0.000E+00
+
+     total cpu time spent up to now is      394.8 secs
+
+     total energy              =     -55.55655423 Ry
+     estimated scf accuracy    <       0.00437700 Ry
+
+     iteration # 45     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  4.4
+
+     negative rho (up, down):  1.291E-01 0.000E+00
+
+     total cpu time spent up to now is      403.9 secs
+
+     total energy              =     -55.55781899 Ry
+     estimated scf accuracy    <       0.00275595 Ry
+
+     iteration # 46     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  3.8
+
+     negative rho (up, down):  1.353E-01 0.000E+00
+
+     total cpu time spent up to now is      412.7 secs
+
+     total energy              =     -55.55752348 Ry
+     estimated scf accuracy    <       0.00291042 Ry
+
+     iteration # 47     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  3.6
+
+     negative rho (up, down):  1.351E-01 0.000E+00
+
+     total cpu time spent up to now is      421.4 secs
+
+     total energy              =     -55.55761744 Ry
+     estimated scf accuracy    <       0.00097426 Ry
+
+     iteration # 48     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  3.2
+
+     negative rho (up, down):  1.359E-01 0.000E+00
+
+     total cpu time spent up to now is      429.9 secs
+
+     total energy              =     -55.55758281 Ry
+     estimated scf accuracy    <       0.00118108 Ry
+
+     iteration # 49     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.372E-01 0.000E+00
+
+     total cpu time spent up to now is      438.4 secs
+
+     total energy              =     -55.55737799 Ry
+     estimated scf accuracy    <       0.00124106 Ry
+
+     iteration # 50     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  3.6
+
+     negative rho (up, down):  1.338E-01 0.000E+00
+
+     total cpu time spent up to now is      447.1 secs
+
+     total energy              =     -55.55752901 Ry
+     estimated scf accuracy    <       0.00050017 Ry
+
+     iteration # 51     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  3.8
+
+     negative rho (up, down):  1.321E-01 0.000E+00
+
+     total cpu time spent up to now is      455.8 secs
+
+     total energy              =     -55.55767468 Ry
+     estimated scf accuracy    <       0.00105981 Ry
+
+     iteration # 52     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.310E-01 0.000E+00
+
+     total cpu time spent up to now is      464.4 secs
+
+     total energy              =     -55.55773133 Ry
+     estimated scf accuracy    <       0.00097760 Ry
+
+     iteration # 53     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.339E-01 0.000E+00
+
+     total cpu time spent up to now is      472.8 secs
+
+     total energy              =     -55.55778554 Ry
+     estimated scf accuracy    <       0.00141220 Ry
+
+     iteration # 54     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  4.6
+
+     negative rho (up, down):  1.343E-01 0.000E+00
+
+     total cpu time spent up to now is      481.9 secs
+
+     total energy              =     -55.55766254 Ry
+     estimated scf accuracy    <       0.00183635 Ry
+
+     iteration # 55     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  4.2
+
+     negative rho (up, down):  1.342E-01 0.000E+00
+
+     total cpu time spent up to now is      490.8 secs
+
+     total energy              =     -55.55765588 Ry
+     estimated scf accuracy    <       0.00111803 Ry
+
+     iteration # 56     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.378E-01 0.000E+00
+
+     total cpu time spent up to now is      499.5 secs
+
+     total energy              =     -55.55800523 Ry
+     estimated scf accuracy    <       0.00138830 Ry
+
+     iteration # 57     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  3.8
+
+     negative rho (up, down):  1.416E-01 0.000E+00
+
+     total cpu time spent up to now is      508.3 secs
+
+     total energy              =     -55.55820414 Ry
+     estimated scf accuracy    <       0.00243928 Ry
+
+     iteration # 58     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  3.2
+
+     negative rho (up, down):  1.467E-01 0.000E+00
+
+     total cpu time spent up to now is      516.8 secs
+
+     total energy              =     -55.55737320 Ry
+     estimated scf accuracy    <       0.00317625 Ry
+
+     iteration # 59     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.441E-01 0.000E+00
+
+     total cpu time spent up to now is      525.5 secs
+
+     total energy              =     -55.55700882 Ry
+     estimated scf accuracy    <       0.00103012 Ry
+
+     iteration # 60     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  3.8
+
+     negative rho (up, down):  1.401E-01 0.000E+00
+
+     total cpu time spent up to now is      534.3 secs
+
+     total energy              =     -55.55699514 Ry
+     estimated scf accuracy    <       0.00145709 Ry
+
+     iteration # 61     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  4.6
+
+     negative rho (up, down):  1.474E-01 0.000E+00
+
+     total cpu time spent up to now is      543.5 secs
+
+     total energy              =     -55.55688467 Ry
+     estimated scf accuracy    <       0.01104908 Ry
+
+     iteration # 62     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  4.0
+
+     negative rho (up, down):  1.568E-01 0.000E+00
+
+     total cpu time spent up to now is      552.5 secs
+
+     total energy              =     -55.55694418 Ry
+     estimated scf accuracy    <       0.00448374 Ry
+
+     iteration # 63     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.654E-01 0.000E+00
+
+     total cpu time spent up to now is      561.2 secs
+
+     total energy              =     -55.55616599 Ry
+     estimated scf accuracy    <       0.00559209 Ry
+
+     iteration # 64     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  3.8
+
+     negative rho (up, down):  1.571E-01 0.000E+00
+
+     total cpu time spent up to now is      570.1 secs
+
+     total energy              =     -55.55678022 Ry
+     estimated scf accuracy    <       0.00088939 Ry
+
+     iteration # 65     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  3.2
+
+     negative rho (up, down):  1.492E-01 0.000E+00
+
+     total cpu time spent up to now is      578.7 secs
+
+     total energy              =     -55.55687560 Ry
+     estimated scf accuracy    <       0.00060158 Ry
+
+     iteration # 66     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.453E-01 0.000E+00
+
+     total cpu time spent up to now is      587.3 secs
+
+     total energy              =     -55.55700518 Ry
+     estimated scf accuracy    <       0.00074623 Ry
+
+     iteration # 67     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  3.2
+
+     negative rho (up, down):  1.393E-01 0.000E+00
+
+     total cpu time spent up to now is      595.8 secs
+
+     total energy              =     -55.55720811 Ry
+     estimated scf accuracy    <       0.00028074 Ry
+
+     iteration # 68     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.51E-06,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.328E-01 0.000E+00
+
+     total cpu time spent up to now is      604.3 secs
+
+     total energy              =     -55.55736169 Ry
+     estimated scf accuracy    <       0.00011175 Ry
+
+     iteration # 69     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.12E-06,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.281E-01 0.000E+00
+
+     total cpu time spent up to now is      612.6 secs
+
+     total energy              =     -55.55746337 Ry
+     estimated scf accuracy    <       0.00010020 Ry
+
+     iteration # 70     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.00E-06,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.233E-01 0.000E+00
+
+     total cpu time spent up to now is      621.1 secs
+
+     total energy              =     -55.55754266 Ry
+     estimated scf accuracy    <       0.00005098 Ry
+
+     iteration # 71     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  5.10E-07,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.191E-01 0.000E+00
+
+     total cpu time spent up to now is      629.5 secs
+
+     total energy              =     -55.55759812 Ry
+     estimated scf accuracy    <       0.00007112 Ry
+
+     iteration # 72     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  5.10E-07,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.165E-01 0.000E+00
+
+     total cpu time spent up to now is      637.9 secs
+
+     total energy              =     -55.55761355 Ry
+     estimated scf accuracy    <       0.00010073 Ry
+
+     iteration # 73     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  5.10E-07,  avg # of iterations =  4.0
+
+     negative rho (up, down):  1.154E-01 0.000E+00
+
+     total cpu time spent up to now is      646.4 secs
+
+     total energy              =     -55.55762154 Ry
+     estimated scf accuracy    <       0.00013004 Ry
+
+     iteration # 74     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  5.10E-07,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.141E-01 0.000E+00
+
+     total cpu time spent up to now is      654.6 secs
+
+     total energy              =     -55.55764773 Ry
+     estimated scf accuracy    <       0.00000755 Ry
+
+     iteration # 75     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  7.55E-08,  avg # of iterations =  3.8
+
+     negative rho (up, down):  1.130E-01 0.000E+00
+
+     total cpu time spent up to now is      662.9 secs
+
+     total energy              =     -55.55764796 Ry
+     estimated scf accuracy    <       0.00000563 Ry
+
+     iteration # 76     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  5.63E-08,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.123E-01 0.000E+00
+
+     total cpu time spent up to now is      670.8 secs
+
+     total energy              =     -55.55764780 Ry
+     estimated scf accuracy    <       0.00000736 Ry
+
+     iteration # 77     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  5.63E-08,  avg # of iterations =  3.2
+
+     negative rho (up, down):  1.119E-01 0.000E+00
+
+     total cpu time spent up to now is      678.6 secs
+
+     total energy              =     -55.55767045 Ry
+     estimated scf accuracy    <       0.00000388 Ry
+
+     iteration # 78     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.88E-08,  avg # of iterations =  4.0
+
+     negative rho (up, down):  1.110E-01 0.000E+00
+
+     total cpu time spent up to now is      686.8 secs
+
+     total energy              =     -55.55765868 Ry
+     estimated scf accuracy    <       0.00000250 Ry
+
+     iteration # 79     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.50E-08,  avg # of iterations =  3.6
+
+     negative rho (up, down):  1.107E-01 0.000E+00
+
+     total cpu time spent up to now is      694.7 secs
+
+     total energy              =     -55.55765944 Ry
+     estimated scf accuracy    <       0.00000036 Ry
+
+     iteration # 80     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.62E-09,  avg # of iterations =  4.0
+
+     negative rho (up, down):  1.105E-01 0.000E+00
+
+     total cpu time spent up to now is      702.7 secs
+
+     total energy              =     -55.55766087 Ry
+     estimated scf accuracy    <       0.00000038 Ry
+
+     iteration # 81     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.62E-09,  avg # of iterations =  3.6
+
+     negative rho (up, down):  1.104E-01 0.000E+00
+
+     total cpu time spent up to now is      710.6 secs
+
+     total energy              =     -55.55765650 Ry
+     estimated scf accuracy    <       0.00000174 Ry
+
+     iteration # 82     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.62E-09,  avg # of iterations =  3.6
+
+     negative rho (up, down):  1.103E-01 0.000E+00
+
+     total cpu time spent up to now is      718.6 secs
+
+     total energy              =     -55.55765548 Ry
+     estimated scf accuracy    <       0.00000020 Ry
+
+     iteration # 83     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.05E-09,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.103E-01 0.000E+00
+
+     total cpu time spent up to now is      726.3 secs
+
+     total energy              =     -55.55766188 Ry
+     estimated scf accuracy    <       0.00000033 Ry
+
+     iteration # 84     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.05E-09,  avg # of iterations =  4.8
+
+     negative rho (up, down):  1.103E-01 0.000E+00
+
+     total cpu time spent up to now is      734.8 secs
+
+     total energy              =     -55.55765845 Ry
+     estimated scf accuracy    <       0.00000272 Ry
+
+     iteration # 85     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.05E-09,  avg # of iterations =  4.0
+
+     negative rho (up, down):  1.103E-01 0.000E+00
+
+     total cpu time spent up to now is      742.9 secs
+
+     total energy              =     -55.55765789 Ry
+     estimated scf accuracy    <       0.00000076 Ry
+
+     iteration # 86     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.05E-09,  avg # of iterations =  4.4
+
+     negative rho (up, down):  1.102E-01 0.000E+00
+
+     total cpu time spent up to now is      750.9 secs
+
+     total energy              =     -55.55765959 Ry
+     estimated scf accuracy    <       0.00000014 Ry
+
+     iteration # 87     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.36E-09,  avg # of iterations =  3.2
+
+     negative rho (up, down):  1.103E-01 0.000E+00
+
+     total cpu time spent up to now is      758.6 secs
+
+     total energy              =     -55.55765753 Ry
+     estimated scf accuracy    <       0.00000038 Ry
+
+     iteration # 88     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.36E-09,  avg # of iterations =  3.2
+
+     negative rho (up, down):  1.103E-01 0.000E+00
+
+     total cpu time spent up to now is      766.4 secs
+
+     total energy              =     -55.55765715 Ry
+     estimated scf accuracy    <       0.00000010 Ry
+
+     iteration # 89     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.05E-09,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.102E-01 0.000E+00
+
+     total cpu time spent up to now is      773.9 secs
+
+     total energy              =     -55.55765784 Ry
+     estimated scf accuracy    <       0.00000010 Ry
+
+     iteration # 90     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  9.80E-10,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.102E-01 0.000E+00
+
+     total cpu time spent up to now is      781.5 secs
+
+     total energy              =     -55.55765807 Ry
+     estimated scf accuracy    <       0.00000012 Ry
+
+     iteration # 91     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  9.80E-10,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.102E-01 0.000E+00
+
+     total cpu time spent up to now is      789.3 secs
+
+     total energy              =     -55.55765760 Ry
+     estimated scf accuracy    <       0.00000028 Ry
+
+     iteration # 92     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  9.80E-10,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.103E-01 0.000E+00
+
+     total cpu time spent up to now is      796.8 secs
+
+     total energy              =     -55.55765113 Ry
+     estimated scf accuracy    <       0.00000020 Ry
+
+     iteration # 93     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  9.80E-10,  avg # of iterations =  3.8
+
+     negative rho (up, down):  1.102E-01 0.000E+00
+
+     total cpu time spent up to now is      804.7 secs
+
+     total energy              =     -55.55765537 Ry
+     estimated scf accuracy    <       0.00000012 Ry
+
+     iteration # 94     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  9.80E-10,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.103E-01 0.000E+00
+
+     total cpu time spent up to now is      812.4 secs
+
+     total energy              =     -55.55765393 Ry
+     estimated scf accuracy    <       0.00000002 Ry
+
+     iteration # 95     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.75E-10,  avg # of iterations =  4.2
+
+     negative rho (up, down):  1.102E-01 0.000E+00
+
+     total cpu time spent up to now is      820.4 secs
+
+     total energy              =     -55.55765464 Ry
+     estimated scf accuracy    <       0.00000011 Ry
+
+     iteration # 96     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.75E-10,  avg # of iterations =  3.6
+
+     negative rho (up, down):  1.102E-01 0.000E+00
+
+     total cpu time spent up to now is      828.2 secs
+
+     total energy              =     -55.55765561 Ry
+     estimated scf accuracy    <       0.00000001 Ry
+
+     iteration # 97     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.32E-10,  avg # of iterations =  4.0
+
+     negative rho (up, down):  1.102E-01 0.000E+00
+
+     total cpu time spent up to now is      836.1 secs
+
+     total energy              =     -55.55765525 Ry
+     estimated scf accuracy    <       0.00000009 Ry
+
+     iteration # 98     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.32E-10,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.102E-01 0.000E+00
+
+     total cpu time spent up to now is      843.7 secs
+
+     total energy              =     -55.55765439 Ry
+     estimated scf accuracy    <       0.00000004 Ry
+
+     iteration # 99     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.32E-10,  avg # of iterations =  4.0
+
+     negative rho (up, down):  1.102E-01 0.000E+00
+
+     total cpu time spent up to now is      851.7 secs
+
+     total energy              =     -55.55765491 Ry
+     estimated scf accuracy    <       0.00000004 Ry
+
+     iteration #100     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.32E-10,  avg # of iterations =  3.8
+
+     negative rho (up, down):  1.102E-01 0.000E+00
+
+     total cpu time spent up to now is      859.5 secs
+
+     total energy              =     -55.55765453 Ry
+     estimated scf accuracy    <          1.2E-09 Ry
+
+     iteration #101     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.16E-11,  avg # of iterations =  4.4
+
+     negative rho (up, down):  1.102E-01 0.000E+00
+
+     total cpu time spent up to now is      867.7 secs
+
+     total energy              =     -55.55765479 Ry
+     estimated scf accuracy    <       0.00000003 Ry
+
+     iteration #102     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.16E-11,  avg # of iterations =  4.2
+
+     negative rho (up, down):  1.102E-01 0.000E+00
+
+     total cpu time spent up to now is      875.1 secs
+
+     End of self-consistent calculation
+
+          k = 0.0000 0.0000 0.0000 ( 45812 PWs)   bands (ev):
+
+   -28.0127 -13.4288 -11.5966 -11.5904 -10.1200
+
+     highest occupied level (ev):   -10.1200
+
+!    total energy              =     -55.55765662 Ry
+
+     total all-electron energy =      -218.185890 Ry
+     estimated scf accuracy    <          9.2E-10 Ry
+
+     The total energy is the sum of the following terms:
+     one-electron contribution =     -84.12008793 Ry
+     hartree contribution      =      43.30261066 Ry
+     xc contribution           =     -11.19744255 Ry
+     ewald contribution        =      11.58085475 Ry
+     one-center paw contrib.   =     -15.12359155 Ry
+
+     convergence has been achieved in 102 iterations
+
+     negative rho (up, down):  1.102E-01 0.000E+00
+
+     Forces acting on atoms (cartesian axes, Ry/au):
+
+     atom    1 type  1   force =    -0.09895219    0.01775270   -0.01858125
+     atom    2 type  1   force =     0.09895219   -0.01775270    0.01858125
+
+     Total force =     0.144582     Total SCF correction =     0.000032
+
+
+     Computing stress (Cartesian axis) and pressure
+
+
+     negative rho (up, down):  1.102E-01 0.000E+00
+          total   stress  (Ry/bohr**3)                   (kbar)     P=        0.74
+   0.00001624  -0.00000006   0.00000032            2.39       -0.01        0.05
+  -0.00000006  -0.00000067   0.00000029           -0.01       -0.10        0.04
+   0.00000032   0.00000029  -0.00000051            0.05        0.04       -0.08
+
+
+     BFGS Geometry Optimization
+     Energy error            =      0.0E+00 Ry
+     Gradient error          =      9.9E-02 Ry/Bohr
+
+     number of scf cycles    =   1
+     number of bfgs steps    =   0
+
+     energy             new  =     -55.5576566202 Ry
+
+     new trust radius        =       0.1022348163 bohr
+     new conv_thr            =       0.0000000010 Ry
+
+
+ATOMIC_POSITIONS (angstrom)
+N            -0.0523632454        0.0093943235       -0.0098327749
+N             1.1523632454       -0.0093943235        0.0098327749
+
+
+
+     Writing output data file ./tmp_N2c/N2c.save/
+     NEW-OLD atomic charge density approx. for the potential
+
+     negative rho (up, down):  1.168E-01 0.000E+00
+
+     total cpu time spent up to now is      896.2 secs
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.00E-06,  avg # of iterations = 10.8
+
+     negative rho (up, down):  8.685E-01 0.000E+00
+
+     total cpu time spent up to now is      907.8 secs
+
+     total energy              =     -55.70386040 Ry
+     estimated scf accuracy    <      11.31043124 Ry
+
+     iteration #  2     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.00E-02,  avg # of iterations =  4.0
+
+     negative rho (up, down):  8.066E+00 0.000E+00
+
+     total cpu time spent up to now is      916.8 secs
+
+     total energy              =     -36.62737551 Ry
+     estimated scf accuracy    <     273.35028527 Ry
+
+     iteration #  3     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.00E-02,  avg # of iterations = 10.6
+
+     negative rho (up, down):  1.726E+01 0.000E+00
+
+     total cpu time spent up to now is      928.5 secs
+
+     total energy              =     -52.60809366 Ry
+     estimated scf accuracy    <    3162.63687121 Ry
+
+     iteration #  4     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.00E-02,  avg # of iterations =  6.0
+
+     negative rho (up, down):  3.120E+01 0.000E+00
+
+     total cpu time spent up to now is      938.3 secs
+
+     total energy              =     -46.96279384 Ry
+     estimated scf accuracy    <    3461.13676076 Ry
+
+     iteration #  5     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.00E-02,  avg # of iterations =  8.0
+
+     negative rho (up, down):  2.850E+01 0.000E+00
+
+     total cpu time spent up to now is      948.9 secs
+
+     total energy              =     -58.10852724 Ry
+     estimated scf accuracy    <     395.68908600 Ry
+
+     iteration #  6     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.00E-02,  avg # of iterations =  6.4
+
+     negative rho (up, down):  4.478E+01 0.000E+00
+
+     total cpu time spent up to now is      959.0 secs
+
+     total energy              =       2.20077425 Ry
+     estimated scf accuracy    <    4027.56079882 Ry
+
+     iteration #  7     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.00E-02,  avg # of iterations =  9.8
+
+     negative rho (up, down):  3.509E+01 0.000E+00
+
+     total cpu time spent up to now is      970.6 secs
+
+     total energy              =      46.02402457 Ry
+     estimated scf accuracy    <    7739.80789815 Ry
+
+     iteration #  8     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.00E-02,  avg # of iterations = 10.6
+
+     negative rho (up, down):  4.438E+01 0.000E+00
+
+     total cpu time spent up to now is      982.5 secs
+
+     total energy              =     -70.40465373 Ry
+     estimated scf accuracy    <    6060.04973548 Ry
+
+     iteration #  9     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.00E-02,  avg # of iterations =  4.2
+
+     negative rho (up, down):  6.490E+01 0.000E+00
+
+     total cpu time spent up to now is      991.6 secs
+
+     total energy              =     -47.82126021 Ry
+     estimated scf accuracy    <    7057.72062657 Ry
+
+     iteration # 10     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.00E-02,  avg # of iterations =  4.8
+
+     negative rho (up, down):  6.539E+01 0.000E+00
+
+     total cpu time spent up to now is     1001.1 secs
+
+     total energy              =     -21.51115167 Ry
+     estimated scf accuracy    <    2163.21823416 Ry
+
+     iteration # 11     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.00E-02,  avg # of iterations =  5.4
+
+     negative rho (up, down):  4.459E+01 0.000E+00
+
+     total cpu time spent up to now is     1010.7 secs
+
+     total energy              =     -51.00949617 Ry
+     estimated scf accuracy    <       2.08957782 Ry
+
+     iteration # 12     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.00E-02,  avg # of iterations =  3.2
+
+     negative rho (up, down):  3.062E+01 0.000E+00
+
+     total cpu time spent up to now is     1019.3 secs
+
+     total energy              =     -53.04771109 Ry
+     estimated scf accuracy    <       0.71132821 Ry
+
+     iteration # 13     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  7.11E-03,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.116E+01 0.000E+00
+
+     total cpu time spent up to now is     1028.0 secs
+
+     total energy              =     -53.99444704 Ry
+     estimated scf accuracy    <       1.09726968 Ry
+
+     iteration # 14     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  7.11E-03,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.430E+01 0.000E+00
+
+     total cpu time spent up to now is     1036.5 secs
+
+     total energy              =     -54.49459120 Ry
+     estimated scf accuracy    <       0.95640682 Ry
+
+     iteration # 15     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  7.11E-03,  avg # of iterations =  3.4
+
+     negative rho (up, down):  9.734E+00 0.000E+00
+
+     total cpu time spent up to now is     1045.3 secs
+
+     total energy              =     -54.75094267 Ry
+     estimated scf accuracy    <       1.10694419 Ry
+
+     iteration # 16     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  7.11E-03,  avg # of iterations =  3.0
+
+     negative rho (up, down):  6.601E+00 0.000E+00
+
+     total cpu time spent up to now is     1053.9 secs
+
+     total energy              =     -54.98244139 Ry
+     estimated scf accuracy    <       1.06698891 Ry
+
+     iteration # 17     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  7.11E-03,  avg # of iterations =  3.8
+
+     negative rho (up, down):  4.429E+00 0.000E+00
+
+     total cpu time spent up to now is     1062.9 secs
+
+     total energy              =     -55.34731063 Ry
+     estimated scf accuracy    <       1.11019709 Ry
+
+     iteration # 18     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  7.11E-03,  avg # of iterations =  3.0
+
+     negative rho (up, down):  3.337E+00 0.000E+00
+
+     total cpu time spent up to now is     1071.6 secs
+
+     total energy              =     -55.14077225 Ry
+     estimated scf accuracy    <       1.40042246 Ry
+
+     iteration # 19     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  7.11E-03,  avg # of iterations =  3.2
+
+     negative rho (up, down):  3.013E+00 0.000E+00
+
+     total cpu time spent up to now is     1080.2 secs
+
+     total energy              =     -54.92680080 Ry
+     estimated scf accuracy    <       0.78050336 Ry
+
+     iteration # 20     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  7.11E-03,  avg # of iterations =  3.8
+
+     negative rho (up, down):  2.678E+00 0.000E+00
+
+     total cpu time spent up to now is     1089.2 secs
+
+     total energy              =     -55.05325858 Ry
+     estimated scf accuracy    <       0.69519860 Ry
+
+     iteration # 21     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  6.95E-03,  avg # of iterations =  3.2
+
+     negative rho (up, down):  2.412E+00 0.000E+00
+
+     total cpu time spent up to now is     1097.8 secs
+
+     total energy              =     -55.13542226 Ry
+     estimated scf accuracy    <       0.94673219 Ry
+
+     iteration # 22     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  6.95E-03,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.069E+00 0.000E+00
+
+     total cpu time spent up to now is     1106.4 secs
+
+     total energy              =     -54.95751356 Ry
+     estimated scf accuracy    <       0.99279329 Ry
+
+     iteration # 23     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  6.95E-03,  avg # of iterations =  4.4
+
+     negative rho (up, down):  1.040E+00 0.000E+00
+
+     total cpu time spent up to now is     1115.6 secs
+
+     total energy              =     -55.40454849 Ry
+     estimated scf accuracy    <       1.01743361 Ry
+
+     iteration # 24     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  6.95E-03,  avg # of iterations =  3.0
+
+     negative rho (up, down):  9.898E-01 0.000E+00
+
+     total cpu time spent up to now is     1124.2 secs
+
+     total energy              =     -55.42396168 Ry
+     estimated scf accuracy    <       1.05245327 Ry
+
+     iteration # 25     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  6.95E-03,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.084E+00 0.000E+00
+
+     total cpu time spent up to now is     1132.8 secs
+
+     total energy              =     -55.35335454 Ry
+     estimated scf accuracy    <       1.04869231 Ry
+
+     iteration # 26     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  6.95E-03,  avg # of iterations =  3.2
+
+     negative rho (up, down):  1.258E+00 0.000E+00
+
+     total cpu time spent up to now is     1141.4 secs
+
+     total energy              =     -55.34329611 Ry
+     estimated scf accuracy    <       0.60818646 Ry
+
+     iteration # 27     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  6.08E-03,  avg # of iterations =  4.2
+
+     negative rho (up, down):  1.191E+00 0.000E+00
+
+     total cpu time spent up to now is     1150.5 secs
+
+     total energy              =     -55.36657306 Ry
+     estimated scf accuracy    <       3.42094914 Ry
+
+     iteration # 28     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  6.08E-03,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.314E+00 0.000E+00
+
+     total cpu time spent up to now is     1159.2 secs
+
+     total energy              =     -55.15066983 Ry
+     estimated scf accuracy    <       1.94109370 Ry
+
+     iteration # 29     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  6.08E-03,  avg # of iterations =  3.2
+
+     negative rho (up, down):  1.190E+00 0.000E+00
+
+     total cpu time spent up to now is     1167.8 secs
+
+     total energy              =     -55.30161001 Ry
+     estimated scf accuracy    <       0.65316447 Ry
+
+     iteration # 30     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  6.08E-03,  avg # of iterations =  3.2
+
+     negative rho (up, down):  2.020E+00 0.000E+00
+
+     total cpu time spent up to now is     1176.5 secs
+
+     total energy              =     -54.91833075 Ry
+     estimated scf accuracy    <       0.61313011 Ry
+
+     iteration # 31     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  6.08E-03,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.146E+00 0.000E+00
+
+     total cpu time spent up to now is     1185.2 secs
+
+     total energy              =     -54.66889943 Ry
+     estimated scf accuracy    <       1.26130731 Ry
+
+     iteration # 32     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  6.08E-03,  avg # of iterations =  3.6
+
+     negative rho (up, down):  1.837E+00 0.000E+00
+
+     total cpu time spent up to now is     1194.0 secs
+
+     total energy              =     -55.02230775 Ry
+     estimated scf accuracy    <       1.98189829 Ry
+
+     iteration # 33     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  6.08E-03,  avg # of iterations =  3.2
+
+     negative rho (up, down):  2.472E+00 0.000E+00
+
+     total cpu time spent up to now is     1202.7 secs
+
+     total energy              =     -54.85906534 Ry
+     estimated scf accuracy    <       0.96807940 Ry
+
+     iteration # 34     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  6.08E-03,  avg # of iterations =  3.2
+
+     negative rho (up, down):  1.644E+00 0.000E+00
+
+     total cpu time spent up to now is     1211.3 secs
+
+     total energy              =     -55.14164783 Ry
+     estimated scf accuracy    <       1.00372725 Ry
+
+     iteration # 35     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  6.08E-03,  avg # of iterations =  3.2
+
+     negative rho (up, down):  1.875E+00 0.000E+00
+
+     total cpu time spent up to now is     1220.0 secs
+
+     total energy              =     -55.01709084 Ry
+     estimated scf accuracy    <       0.71316866 Ry
+
+     iteration # 36     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  6.08E-03,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.460E+00 0.000E+00
+
+     total cpu time spent up to now is     1228.8 secs
+
+     total energy              =     -54.83094519 Ry
+     estimated scf accuracy    <       1.12117083 Ry
+
+     iteration # 37     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  6.08E-03,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.945E+00 0.000E+00
+
+     total cpu time spent up to now is     1237.6 secs
+
+     total energy              =     -54.81717244 Ry
+     estimated scf accuracy    <       0.68267769 Ry
+
+     iteration # 38     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  6.08E-03,  avg # of iterations =  3.6
+
+     negative rho (up, down):  2.233E+00 0.000E+00
+
+     total cpu time spent up to now is     1246.5 secs
+
+     total energy              =     -54.98577288 Ry
+     estimated scf accuracy    <       1.39691622 Ry
+
+     iteration # 39     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  6.08E-03,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.451E+00 0.000E+00
+
+     total cpu time spent up to now is     1255.2 secs
+
+     total energy              =     -54.96621557 Ry
+     estimated scf accuracy    <       0.86052728 Ry
+
+     iteration # 40     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  6.08E-03,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.628E+00 0.000E+00
+
+     total cpu time spent up to now is     1263.9 secs
+
+     total energy              =     -55.22643665 Ry
+     estimated scf accuracy    <       1.18109050 Ry
+
+     iteration # 41     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  6.08E-03,  avg # of iterations =  3.2
+
+     negative rho (up, down):  1.174E+00 0.000E+00
+
+     total cpu time spent up to now is     1272.6 secs
+
+     total energy              =     -55.44724655 Ry
+     estimated scf accuracy    <       1.05086781 Ry
+
+     iteration # 42     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  6.08E-03,  avg # of iterations =  3.2
+
+     negative rho (up, down):  2.427E+00 0.000E+00
+
+     total cpu time spent up to now is     1281.2 secs
+
+     total energy              =     -54.82588119 Ry
+     estimated scf accuracy    <       1.24615192 Ry
+
+     iteration # 43     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  6.08E-03,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.029E+00 0.000E+00
+
+     total cpu time spent up to now is     1290.0 secs
+
+     total energy              =     -55.38039118 Ry
+     estimated scf accuracy    <       0.93196594 Ry
+
+     iteration # 44     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  6.08E-03,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.616E+00 0.000E+00
+
+     total cpu time spent up to now is     1298.7 secs
+
+     total energy              =     -55.29687248 Ry
+     estimated scf accuracy    <       0.50005990 Ry
+
+     iteration # 45     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  5.00E-03,  avg # of iterations =  3.2
+
+     negative rho (up, down):  1.102E+00 0.000E+00
+
+     total cpu time spent up to now is     1307.4 secs
+
+     total energy              =     -55.40828669 Ry
+     estimated scf accuracy    <       0.62228982 Ry
+
+     iteration # 46     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  5.00E-03,  avg # of iterations =  3.2
+
+     negative rho (up, down):  2.054E+00 0.000E+00
+
+     total cpu time spent up to now is     1316.1 secs
+
+     total energy              =     -55.24745605 Ry
+     estimated scf accuracy    <       0.60895518 Ry
+
+     iteration # 47     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  5.00E-03,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.704E+00 0.000E+00
+
+     total cpu time spent up to now is     1324.8 secs
+
+     total energy              =     -54.82147795 Ry
+     estimated scf accuracy    <       1.54703253 Ry
+
+     iteration # 48     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  5.00E-03,  avg # of iterations =  4.4
+
+     negative rho (up, down):  9.730E-01 0.000E+00
+
+     total cpu time spent up to now is     1334.0 secs
+
+     total energy              =     -55.16198056 Ry
+     estimated scf accuracy    <       2.69588473 Ry
+
+     iteration # 49     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  5.00E-03,  avg # of iterations =  4.4
+
+     negative rho (up, down):  9.104E-01 0.000E+00
+
+     total cpu time spent up to now is     1343.1 secs
+
+     total energy              =     -55.38321721 Ry
+     estimated scf accuracy    <       0.08488802 Ry
+
+     iteration # 50     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  4.2
+
+     negative rho (up, down):  8.536E-01 0.000E+00
+
+     total cpu time spent up to now is     1352.2 secs
+
+     total energy              =     -55.31644154 Ry
+     estimated scf accuracy    <       0.18354315 Ry
+
+     iteration # 51     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  4.2
+
+     negative rho (up, down):  1.153E+00 0.000E+00
+
+     total cpu time spent up to now is     1361.3 secs
+
+     total energy              =     -55.27313636 Ry
+     estimated scf accuracy    <       0.12636017 Ry
+
+     iteration # 52     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.180E+00 0.000E+00
+
+     total cpu time spent up to now is     1370.1 secs
+
+     total energy              =     -55.29470944 Ry
+     estimated scf accuracy    <       0.35564561 Ry
+
+     iteration # 53     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.2
+
+     negative rho (up, down):  1.017E+00 0.000E+00
+
+     total cpu time spent up to now is     1378.8 secs
+
+     total energy              =     -55.32921818 Ry
+     estimated scf accuracy    <       0.40502330 Ry
+
+     iteration # 54     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  8.607E-01 0.000E+00
+
+     total cpu time spent up to now is     1387.5 secs
+
+     total energy              =     -55.36266283 Ry
+     estimated scf accuracy    <       0.31721871 Ry
+
+     iteration # 55     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  8.175E-01 0.000E+00
+
+     total cpu time spent up to now is     1396.2 secs
+
+     total energy              =     -55.43310233 Ry
+     estimated scf accuracy    <       0.23972715 Ry
+
+     iteration # 56     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  6.476E-01 0.000E+00
+
+     total cpu time spent up to now is     1405.0 secs
+
+     total energy              =     -55.39697528 Ry
+     estimated scf accuracy    <       0.18898374 Ry
+
+     iteration # 57     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  6.220E-01 0.000E+00
+
+     total cpu time spent up to now is     1413.7 secs
+
+     total energy              =     -55.40717812 Ry
+     estimated scf accuracy    <       0.15226266 Ry
+
+     iteration # 58     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  5.663E-01 0.000E+00
+
+     total cpu time spent up to now is     1422.6 secs
+
+     total energy              =     -55.44020166 Ry
+     estimated scf accuracy    <       0.12563419 Ry
+
+     iteration # 59     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  5.656E-01 0.000E+00
+
+     total cpu time spent up to now is     1431.5 secs
+
+     total energy              =     -55.46894621 Ry
+     estimated scf accuracy    <       0.16944938 Ry
+
+     iteration # 60     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  6.420E-01 0.000E+00
+
+     total cpu time spent up to now is     1440.1 secs
+
+     total energy              =     -55.44879552 Ry
+     estimated scf accuracy    <       0.16126008 Ry
+
+     iteration # 61     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  6.480E-01 0.000E+00
+
+     total cpu time spent up to now is     1448.9 secs
+
+     total energy              =     -55.41139180 Ry
+     estimated scf accuracy    <       0.44419974 Ry
+
+     iteration # 62     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  1.574E+00 0.000E+00
+
+     total cpu time spent up to now is     1457.8 secs
+
+     total energy              =     -55.22863566 Ry
+     estimated scf accuracy    <       0.12922436 Ry
+
+     iteration # 63     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  6.614E-01 0.000E+00
+
+     total cpu time spent up to now is     1466.7 secs
+
+     total energy              =     -55.42535515 Ry
+     estimated scf accuracy    <       0.48732369 Ry
+
+     iteration # 64     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  6.495E-01 0.000E+00
+
+     total cpu time spent up to now is     1475.6 secs
+
+     total energy              =     -55.44285921 Ry
+     estimated scf accuracy    <       0.09713910 Ry
+
+     iteration # 65     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  6.841E-01 0.000E+00
+
+     total cpu time spent up to now is     1484.5 secs
+
+     total energy              =     -55.46709271 Ry
+     estimated scf accuracy    <       0.20432580 Ry
+
+     iteration # 66     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.421E+00 0.000E+00
+
+     total cpu time spent up to now is     1493.2 secs
+
+     total energy              =     -55.33136952 Ry
+     estimated scf accuracy    <       0.35583486 Ry
+
+     iteration # 67     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  4.4
+
+     negative rho (up, down):  1.475E+00 0.000E+00
+
+     total cpu time spent up to now is     1502.4 secs
+
+     total energy              =     -55.22340675 Ry
+     estimated scf accuracy    <       1.00822915 Ry
+
+     iteration # 68     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  6.605E-01 0.000E+00
+
+     total cpu time spent up to now is     1511.4 secs
+
+     total energy              =     -55.43311153 Ry
+     estimated scf accuracy    <       0.46434092 Ry
+
+     iteration # 69     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  4.4
+
+     negative rho (up, down):  5.780E-01 0.000E+00
+
+     total cpu time spent up to now is     1520.6 secs
+
+     total energy              =     -55.46752325 Ry
+     estimated scf accuracy    <       0.11885754 Ry
+
+     iteration # 70     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.281E+00 0.000E+00
+
+     total cpu time spent up to now is     1529.4 secs
+
+     total energy              =     -55.35764409 Ry
+     estimated scf accuracy    <       0.10056762 Ry
+
+     iteration # 71     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.914E-01 0.000E+00
+
+     total cpu time spent up to now is     1538.2 secs
+
+     total energy              =     -55.50806468 Ry
+     estimated scf accuracy    <       0.43056743 Ry
+
+     iteration # 72     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  5.363E-01 0.000E+00
+
+     total cpu time spent up to now is     1547.0 secs
+
+     total energy              =     -55.45350867 Ry
+     estimated scf accuracy    <       0.13072505 Ry
+
+     iteration # 73     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  7.652E-01 0.000E+00
+
+     total cpu time spent up to now is     1555.8 secs
+
+     total energy              =     -55.43284327 Ry
+     estimated scf accuracy    <       0.10689378 Ry
+
+     iteration # 74     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  9.555E-01 0.000E+00
+
+     total cpu time spent up to now is     1564.5 secs
+
+     total energy              =     -55.36095874 Ry
+     estimated scf accuracy    <       0.14449110 Ry
+
+     iteration # 75     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  4.604E-01 0.000E+00
+
+     total cpu time spent up to now is     1573.5 secs
+
+     total energy              =     -55.45030081 Ry
+     estimated scf accuracy    <       0.17611905 Ry
+
+     iteration # 76     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  4.131E-01 0.000E+00
+
+     total cpu time spent up to now is     1582.3 secs
+
+     total energy              =     -55.46695885 Ry
+     estimated scf accuracy    <       0.12040075 Ry
+
+     iteration # 77     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  6.648E-01 0.000E+00
+
+     total cpu time spent up to now is     1591.1 secs
+
+     total energy              =     -55.46629309 Ry
+     estimated scf accuracy    <       0.16058961 Ry
+
+     iteration # 78     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  6.936E-01 0.000E+00
+
+     total cpu time spent up to now is     1600.0 secs
+
+     total energy              =     -55.47207989 Ry
+     estimated scf accuracy    <       0.30617129 Ry
+
+     iteration # 79     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  6.411E-01 0.000E+00
+
+     total cpu time spent up to now is     1608.7 secs
+
+     total energy              =     -55.46957885 Ry
+     estimated scf accuracy    <       0.22848770 Ry
+
+     iteration # 80     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  7.353E-01 0.000E+00
+
+     total cpu time spent up to now is     1617.5 secs
+
+     total energy              =     -55.45159547 Ry
+     estimated scf accuracy    <       0.10381666 Ry
+
+     iteration # 81     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  4.204E-01 0.000E+00
+
+     total cpu time spent up to now is     1626.3 secs
+
+     total energy              =     -55.49068841 Ry
+     estimated scf accuracy    <       0.28101499 Ry
+
+     iteration # 82     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  8.49E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.376E-01 0.000E+00
+
+     total cpu time spent up to now is     1635.1 secs
+
+     total energy              =     -55.50026703 Ry
+     estimated scf accuracy    <       0.07735467 Ry
+
+     iteration # 83     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  7.74E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.001E+00 0.000E+00
+
+     total cpu time spent up to now is     1643.8 secs
+
+     total energy              =     -55.38378922 Ry
+     estimated scf accuracy    <       0.12332072 Ry
+
+     iteration # 84     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  7.74E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  5.862E-01 0.000E+00
+
+     total cpu time spent up to now is     1652.4 secs
+
+     total energy              =     -55.45227343 Ry
+     estimated scf accuracy    <       0.31974329 Ry
+
+     iteration # 85     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  7.74E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  4.266E-01 0.000E+00
+
+     total cpu time spent up to now is     1661.0 secs
+
+     total energy              =     -55.46792279 Ry
+     estimated scf accuracy    <       0.10279775 Ry
+
+     iteration # 86     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  7.74E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  5.122E-01 0.000E+00
+
+     total cpu time spent up to now is     1669.5 secs
+
+     total energy              =     -55.48162561 Ry
+     estimated scf accuracy    <       0.14110267 Ry
+
+     iteration # 87     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  7.74E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  1.264E+00 0.000E+00
+
+     total cpu time spent up to now is     1678.1 secs
+
+     total energy              =     -55.30285455 Ry
+     estimated scf accuracy    <       0.04844285 Ry
+
+     iteration # 88     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.84E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  1.352E+00 0.000E+00
+
+     total cpu time spent up to now is     1686.8 secs
+
+     total energy              =     -55.28999253 Ry
+     estimated scf accuracy    <       0.40055133 Ry
+
+     iteration # 89     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.84E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.918E-01 0.000E+00
+
+     total cpu time spent up to now is     1695.3 secs
+
+     total energy              =     -55.46520103 Ry
+     estimated scf accuracy    <       0.41861033 Ry
+
+     iteration # 90     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.84E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  4.218E-01 0.000E+00
+
+     total cpu time spent up to now is     1703.8 secs
+
+     total energy              =     -55.48514996 Ry
+     estimated scf accuracy    <       0.08312100 Ry
+
+     iteration # 91     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.84E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  5.783E-01 0.000E+00
+
+     total cpu time spent up to now is     1712.5 secs
+
+     total energy              =     -55.42950351 Ry
+     estimated scf accuracy    <       0.11005968 Ry
+
+     iteration # 92     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.84E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  4.175E-01 0.000E+00
+
+     total cpu time spent up to now is     1721.1 secs
+
+     total energy              =     -55.49279858 Ry
+     estimated scf accuracy    <       0.05612368 Ry
+
+     iteration # 93     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.84E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  5.511E-01 0.000E+00
+
+     total cpu time spent up to now is     1729.7 secs
+
+     total energy              =     -55.49912415 Ry
+     estimated scf accuracy    <       0.06393700 Ry
+
+     iteration # 94     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.84E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  4.483E-01 0.000E+00
+
+     total cpu time spent up to now is     1738.1 secs
+
+     total energy              =     -55.49806851 Ry
+     estimated scf accuracy    <       0.07279292 Ry
+
+     iteration # 95     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.84E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  4.162E-01 0.000E+00
+
+     total cpu time spent up to now is     1746.6 secs
+
+     total energy              =     -55.51119478 Ry
+     estimated scf accuracy    <       0.12563072 Ry
+
+     iteration # 96     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.84E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  7.112E-01 0.000E+00
+
+     total cpu time spent up to now is     1755.0 secs
+
+     total energy              =     -55.43303127 Ry
+     estimated scf accuracy    <       0.11756157 Ry
+
+     iteration # 97     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.84E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  1.849E+00 0.000E+00
+
+     total cpu time spent up to now is     1763.5 secs
+
+     total energy              =     -55.19356502 Ry
+     estimated scf accuracy    <       0.13053775 Ry
+
+     iteration # 98     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.84E-04,  avg # of iterations =  4.4
+
+     negative rho (up, down):  3.182E+00 0.000E+00
+
+     total cpu time spent up to now is     1772.4 secs
+
+     total energy              =     -54.96389538 Ry
+     estimated scf accuracy    <       1.08074617 Ry
+
+     iteration # 99     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.84E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  2.092E+00 0.000E+00
+
+     total cpu time spent up to now is     1781.1 secs
+
+     total energy              =     -55.21177273 Ry
+     estimated scf accuracy    <       2.58126191 Ry
+
+     iteration #100     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.84E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  1.961E+00 0.000E+00
+
+     total cpu time spent up to now is     1789.7 secs
+
+     total energy              =     -55.20746671 Ry
+     estimated scf accuracy    <       1.41325342 Ry
+
+     iteration #101     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.84E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  1.542E+00 0.000E+00
+
+     total cpu time spent up to now is     1798.3 secs
+
+     total energy              =     -55.28482835 Ry
+     estimated scf accuracy    <       0.93073273 Ry
+
+     iteration #102     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.84E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  1.160E+00 0.000E+00
+
+     total cpu time spent up to now is     1807.0 secs
+
+     total energy              =     -55.38584182 Ry
+     estimated scf accuracy    <       0.59468901 Ry
+
+     iteration #103     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.84E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  4.837E-01 0.000E+00
+
+     total cpu time spent up to now is     1815.7 secs
+
+     total energy              =     -55.49703758 Ry
+     estimated scf accuracy    <       0.40440187 Ry
+
+     iteration #104     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.84E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  4.801E-01 0.000E+00
+
+     total cpu time spent up to now is     1824.4 secs
+
+     total energy              =     -55.49784916 Ry
+     estimated scf accuracy    <       0.17740754 Ry
+
+     iteration #105     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.84E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  6.414E-01 0.000E+00
+
+     total cpu time spent up to now is     1832.9 secs
+
+     total energy              =     -55.43465721 Ry
+     estimated scf accuracy    <       0.04012995 Ry
+
+     iteration #106     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  5.385E-01 0.000E+00
+
+     total cpu time spent up to now is     1841.5 secs
+
+     total energy              =     -55.45438216 Ry
+     estimated scf accuracy    <       0.11666325 Ry
+
+     iteration #107     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  9.091E-01 0.000E+00
+
+     total cpu time spent up to now is     1850.0 secs
+
+     total energy              =     -55.37798267 Ry
+     estimated scf accuracy    <       0.09236428 Ry
+
+     iteration #108     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  6.313E-01 0.000E+00
+
+     total cpu time spent up to now is     1858.6 secs
+
+     total energy              =     -55.41988807 Ry
+     estimated scf accuracy    <       0.20850775 Ry
+
+     iteration #109     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  4.133E-01 0.000E+00
+
+     total cpu time spent up to now is     1867.3 secs
+
+     total energy              =     -55.47308325 Ry
+     estimated scf accuracy    <       0.16736970 Ry
+
+     iteration #110     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  3.691E-01 0.000E+00
+
+     total cpu time spent up to now is     1875.9 secs
+
+     total energy              =     -55.47890927 Ry
+     estimated scf accuracy    <       0.07614972 Ry
+
+     iteration #111     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  4.423E-01 0.000E+00
+
+     total cpu time spent up to now is     1884.5 secs
+
+     total energy              =     -55.50538639 Ry
+     estimated scf accuracy    <       0.22226424 Ry
+
+     iteration #112     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  8.107E-01 0.000E+00
+
+     total cpu time spent up to now is     1893.0 secs
+
+     total energy              =     -55.34168312 Ry
+     estimated scf accuracy    <       0.27319084 Ry
+
+     iteration #113     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  4.2
+
+     negative rho (up, down):  7.552E-01 0.000E+00
+
+     total cpu time spent up to now is     1901.8 secs
+
+     total energy              =     -55.36858937 Ry
+     estimated scf accuracy    <       0.32976627 Ry
+
+     iteration #114     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  7.201E-01 0.000E+00
+
+     total cpu time spent up to now is     1910.6 secs
+
+     total energy              =     -55.39342616 Ry
+     estimated scf accuracy    <       0.04704216 Ry
+
+     iteration #115     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  1.409E+00 0.000E+00
+
+     total cpu time spent up to now is     1919.2 secs
+
+     total energy              =     -55.24898623 Ry
+     estimated scf accuracy    <       0.26933353 Ry
+
+     iteration #116     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  4.2
+
+     negative rho (up, down):  1.355E+00 0.000E+00
+
+     total cpu time spent up to now is     1928.1 secs
+
+     total energy              =     -55.25488947 Ry
+     estimated scf accuracy    <       0.64167125 Ry
+
+     iteration #117     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  5.537E-01 0.000E+00
+
+     total cpu time spent up to now is     1936.7 secs
+
+     total energy              =     -55.45585707 Ry
+     estimated scf accuracy    <       0.27647686 Ry
+
+     iteration #118     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  5.839E-01 0.000E+00
+
+     total cpu time spent up to now is     1945.2 secs
+
+     total energy              =     -55.46537780 Ry
+     estimated scf accuracy    <       0.22555813 Ry
+
+     iteration #119     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.004E+00 0.000E+00
+
+     total cpu time spent up to now is     1953.7 secs
+
+     total energy              =     -55.34142703 Ry
+     estimated scf accuracy    <       0.18448985 Ry
+
+     iteration #120     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  4.2
+
+     negative rho (up, down):  9.720E-01 0.000E+00
+
+     total cpu time spent up to now is     1962.5 secs
+
+     total energy              =     -55.38273421 Ry
+     estimated scf accuracy    <       0.32611408 Ry
+
+     iteration #121     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.022E+00 0.000E+00
+
+     total cpu time spent up to now is     1971.0 secs
+
+     total energy              =     -55.37788190 Ry
+     estimated scf accuracy    <       0.35023408 Ry
+
+     iteration #122     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.367E+00 0.000E+00
+
+     total cpu time spent up to now is     1979.3 secs
+
+     total energy              =     -55.27144406 Ry
+     estimated scf accuracy    <       0.32273461 Ry
+
+     iteration #123     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  1.238E+00 0.000E+00
+
+     total cpu time spent up to now is     1988.0 secs
+
+     total energy              =     -55.28044016 Ry
+     estimated scf accuracy    <       0.38876242 Ry
+
+     iteration #124     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  4.2
+
+     negative rho (up, down):  7.135E-01 0.000E+00
+
+     total cpu time spent up to now is     1996.8 secs
+
+     total energy              =     -55.40439713 Ry
+     estimated scf accuracy    <       0.46271716 Ry
+
+     iteration #125     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  6.189E-01 0.000E+00
+
+     total cpu time spent up to now is     2005.5 secs
+
+     total energy              =     -55.45229772 Ry
+     estimated scf accuracy    <       0.15146007 Ry
+
+     iteration #126     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  4.4
+
+     negative rho (up, down):  9.243E-01 0.000E+00
+
+     total cpu time spent up to now is     2014.4 secs
+
+     total energy              =     -55.38585196 Ry
+     estimated scf accuracy    <       0.37227103 Ry
+
+     iteration #127     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  4.2
+
+     negative rho (up, down):  1.036E+00 0.000E+00
+
+     total cpu time spent up to now is     2023.2 secs
+
+     total energy              =     -55.40581534 Ry
+     estimated scf accuracy    <       0.35441952 Ry
+
+     iteration #128     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  1.157E+00 0.000E+00
+
+     total cpu time spent up to now is     2031.8 secs
+
+     total energy              =     -55.38636604 Ry
+     estimated scf accuracy    <       0.37444830 Ry
+
+     iteration #129     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  7.905E-01 0.000E+00
+
+     total cpu time spent up to now is     2040.2 secs
+
+     total energy              =     -55.38345939 Ry
+     estimated scf accuracy    <       0.48306342 Ry
+
+     iteration #130     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  4.6
+
+     negative rho (up, down):  3.699E-01 0.000E+00
+
+     total cpu time spent up to now is     2049.2 secs
+
+     total energy              =     -55.44317169 Ry
+     estimated scf accuracy    <       0.15584973 Ry
+
+     iteration #131     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  4.2
+
+     negative rho (up, down):  4.425E-01 0.000E+00
+
+     total cpu time spent up to now is     2057.9 secs
+
+     total energy              =     -55.48426086 Ry
+     estimated scf accuracy    <       0.12187547 Ry
+
+     iteration #132     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.774E-01 0.000E+00
+
+     total cpu time spent up to now is     2066.4 secs
+
+     total energy              =     -55.46243949 Ry
+     estimated scf accuracy    <       0.17236618 Ry
+
+     iteration #133     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  3.150E-01 0.000E+00
+
+     total cpu time spent up to now is     2074.8 secs
+
+     total energy              =     -55.49523211 Ry
+     estimated scf accuracy    <       0.06268879 Ry
+
+     iteration #134     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  3.280E-01 0.000E+00
+
+     total cpu time spent up to now is     2083.1 secs
+
+     total energy              =     -55.49163223 Ry
+     estimated scf accuracy    <       0.06785850 Ry
+
+     iteration #135     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  4.01E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  4.046E-01 0.000E+00
+
+     total cpu time spent up to now is     2091.4 secs
+
+     total energy              =     -55.49560486 Ry
+     estimated scf accuracy    <       0.03279934 Ry
+
+     iteration #136     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.28E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  4.942E-01 0.000E+00
+
+     total cpu time spent up to now is     2100.1 secs
+
+     total energy              =     -55.44089173 Ry
+     estimated scf accuracy    <       0.44722408 Ry
+
+     iteration #137     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.28E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  4.256E-01 0.000E+00
+
+     total cpu time spent up to now is     2108.7 secs
+
+     total energy              =     -55.47298462 Ry
+     estimated scf accuracy    <       0.10946570 Ry
+
+     iteration #138     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.28E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  4.074E-01 0.000E+00
+
+     total cpu time spent up to now is     2117.1 secs
+
+     total energy              =     -55.47959805 Ry
+     estimated scf accuracy    <       0.04134336 Ry
+
+     iteration #139     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.28E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  4.626E-01 0.000E+00
+
+     total cpu time spent up to now is     2125.6 secs
+
+     total energy              =     -55.47732263 Ry
+     estimated scf accuracy    <       0.09182137 Ry
+
+     iteration #140     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.28E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  4.701E-01 0.000E+00
+
+     total cpu time spent up to now is     2134.0 secs
+
+     total energy              =     -55.48903452 Ry
+     estimated scf accuracy    <       0.14462645 Ry
+
+     iteration #141     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.28E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  5.008E-01 0.000E+00
+
+     total cpu time spent up to now is     2142.5 secs
+
+     total energy              =     -55.48090514 Ry
+     estimated scf accuracy    <       0.14711443 Ry
+
+     iteration #142     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.28E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  4.962E-01 0.000E+00
+
+     total cpu time spent up to now is     2151.0 secs
+
+     total energy              =     -55.48580540 Ry
+     estimated scf accuracy    <       0.08058437 Ry
+
+     iteration #143     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.28E-04,  avg # of iterations =  3.2
+
+     negative rho (up, down):  4.399E-01 0.000E+00
+
+     total cpu time spent up to now is     2159.5 secs
+
+     total energy              =     -55.48096333 Ry
+     estimated scf accuracy    <       0.09075416 Ry
+
+     iteration #144     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.28E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  3.985E-01 0.000E+00
+
+     total cpu time spent up to now is     2168.2 secs
+
+     total energy              =     -55.49622021 Ry
+     estimated scf accuracy    <       0.08716836 Ry
+
+     iteration #145     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.28E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  4.682E-01 0.000E+00
+
+     total cpu time spent up to now is     2176.8 secs
+
+     total energy              =     -55.47849361 Ry
+     estimated scf accuracy    <       0.15192537 Ry
+
+     iteration #146     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.28E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  4.772E-01 0.000E+00
+
+     total cpu time spent up to now is     2185.4 secs
+
+     total energy              =     -55.47969750 Ry
+     estimated scf accuracy    <       0.11682470 Ry
+
+     iteration #147     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.28E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  5.540E-01 0.000E+00
+
+     total cpu time spent up to now is     2194.0 secs
+
+     total energy              =     -55.49398512 Ry
+     estimated scf accuracy    <       0.06043178 Ry
+
+     iteration #148     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.28E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  3.880E-01 0.000E+00
+
+     total cpu time spent up to now is     2202.7 secs
+
+     total energy              =     -55.47951564 Ry
+     estimated scf accuracy    <       0.11688013 Ry
+
+     iteration #149     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.28E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  2.998E-01 0.000E+00
+
+     total cpu time spent up to now is     2211.2 secs
+
+     total energy              =     -55.51219726 Ry
+     estimated scf accuracy    <       0.09072589 Ry
+
+     iteration #150     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.28E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.177E-01 0.000E+00
+
+     total cpu time spent up to now is     2219.8 secs
+
+     total energy              =     -55.50742335 Ry
+     estimated scf accuracy    <       0.11028201 Ry
+
+     iteration #151     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.28E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.581E-01 0.000E+00
+
+     total cpu time spent up to now is     2228.2 secs
+
+     total energy              =     -55.49638382 Ry
+     estimated scf accuracy    <       0.06401409 Ry
+
+     iteration #152     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.28E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  3.746E-01 0.000E+00
+
+     total cpu time spent up to now is     2236.8 secs
+
+     total energy              =     -55.48749236 Ry
+     estimated scf accuracy    <       0.17546698 Ry
+
+     iteration #153     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.28E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  3.739E-01 0.000E+00
+
+     total cpu time spent up to now is     2245.4 secs
+
+     total energy              =     -55.49901753 Ry
+     estimated scf accuracy    <       0.08119604 Ry
+
+     iteration #154     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  3.28E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.558E-01 0.000E+00
+
+     total cpu time spent up to now is     2253.8 secs
+
+     total energy              =     -55.50344001 Ry
+     estimated scf accuracy    <       0.02936599 Ry
+
+     iteration #155     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.541E-01 0.000E+00
+
+     total cpu time spent up to now is     2262.3 secs
+
+     total energy              =     -55.51037941 Ry
+     estimated scf accuracy    <       0.04857749 Ry
+
+     iteration #156     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  4.238E-01 0.000E+00
+
+     total cpu time spent up to now is     2270.8 secs
+
+     total energy              =     -55.49603239 Ry
+     estimated scf accuracy    <       0.19815435 Ry
+
+     iteration #157     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  4.340E-01 0.000E+00
+
+     total cpu time spent up to now is     2279.3 secs
+
+     total energy              =     -55.49323731 Ry
+     estimated scf accuracy    <       0.07902245 Ry
+
+     iteration #158     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  5.395E-01 0.000E+00
+
+     total cpu time spent up to now is     2287.9 secs
+
+     total energy              =     -55.47430726 Ry
+     estimated scf accuracy    <       0.10033943 Ry
+
+     iteration #159     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  4.866E-01 0.000E+00
+
+     total cpu time spent up to now is     2296.5 secs
+
+     total energy              =     -55.46775452 Ry
+     estimated scf accuracy    <       0.16146983 Ry
+
+     iteration #160     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  4.192E-01 0.000E+00
+
+     total cpu time spent up to now is     2305.2 secs
+
+     total energy              =     -55.48572714 Ry
+     estimated scf accuracy    <       0.07831263 Ry
+
+     iteration #161     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  5.478E-01 0.000E+00
+
+     total cpu time spent up to now is     2313.7 secs
+
+     total energy              =     -55.46925510 Ry
+     estimated scf accuracy    <       0.05379916 Ry
+
+     iteration #162     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.897E-01 0.000E+00
+
+     total cpu time spent up to now is     2322.2 secs
+
+     total energy              =     -55.48382923 Ry
+     estimated scf accuracy    <       0.12821049 Ry
+
+     iteration #163     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  3.935E-01 0.000E+00
+
+     total cpu time spent up to now is     2330.8 secs
+
+     total energy              =     -55.49424108 Ry
+     estimated scf accuracy    <       0.04819309 Ry
+
+     iteration #164     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  4.695E-01 0.000E+00
+
+     total cpu time spent up to now is     2339.2 secs
+
+     total energy              =     -55.47735677 Ry
+     estimated scf accuracy    <       0.09046828 Ry
+
+     iteration #165     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  5.673E-01 0.000E+00
+
+     total cpu time spent up to now is     2347.6 secs
+
+     total energy              =     -55.48808709 Ry
+     estimated scf accuracy    <       0.14255079 Ry
+
+     iteration #166     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  8.061E-01 0.000E+00
+
+     total cpu time spent up to now is     2356.3 secs
+
+     total energy              =     -55.41806802 Ry
+     estimated scf accuracy    <       0.24495552 Ry
+
+     iteration #167     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  4.2
+
+     negative rho (up, down):  9.241E-01 0.000E+00
+
+     total cpu time spent up to now is     2365.0 secs
+
+     total energy              =     -55.39472225 Ry
+     estimated scf accuracy    <       0.24475858 Ry
+
+     iteration #168     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  8.918E-01 0.000E+00
+
+     total cpu time spent up to now is     2373.7 secs
+
+     total energy              =     -55.40721003 Ry
+     estimated scf accuracy    <       0.09414479 Ry
+
+     iteration #169     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  8.455E-01 0.000E+00
+
+     total cpu time spent up to now is     2382.0 secs
+
+     total energy              =     -55.41084705 Ry
+     estimated scf accuracy    <       0.10769710 Ry
+
+     iteration #170     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  5.444E-01 0.000E+00
+
+     total cpu time spent up to now is     2390.6 secs
+
+     total energy              =     -55.43858535 Ry
+     estimated scf accuracy    <       0.14313643 Ry
+
+     iteration #171     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  4.2
+
+     negative rho (up, down):  5.691E-01 0.000E+00
+
+     total cpu time spent up to now is     2399.5 secs
+
+     total energy              =     -55.45550695 Ry
+     estimated scf accuracy    <       0.17973533 Ry
+
+     iteration #172     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  8.624E-01 0.000E+00
+
+     total cpu time spent up to now is     2407.9 secs
+
+     total energy              =     -55.40030264 Ry
+     estimated scf accuracy    <       0.12467378 Ry
+
+     iteration #173     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.375E+00 0.000E+00
+
+     total cpu time spent up to now is     2416.5 secs
+
+     total energy              =     -55.28644547 Ry
+     estimated scf accuracy    <       0.11544564 Ry
+
+     iteration #174     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  1.455E+00 0.000E+00
+
+     total cpu time spent up to now is     2425.1 secs
+
+     total energy              =     -55.31275973 Ry
+     estimated scf accuracy    <       0.48753813 Ry
+
+     iteration #175     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  8.226E-01 0.000E+00
+
+     total cpu time spent up to now is     2433.9 secs
+
+     total energy              =     -55.36504571 Ry
+     estimated scf accuracy    <       0.73704382 Ry
+
+     iteration #176     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  4.4
+
+     negative rho (up, down):  1.027E+00 0.000E+00
+
+     total cpu time spent up to now is     2442.7 secs
+
+     total energy              =     -55.35289197 Ry
+     estimated scf accuracy    <       0.09468897 Ry
+
+     iteration #177     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  1.440E+00 0.000E+00
+
+     total cpu time spent up to now is     2451.4 secs
+
+     total energy              =     -55.24998803 Ry
+     estimated scf accuracy    <       0.36451496 Ry
+
+     iteration #178     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  1.739E+00 0.000E+00
+
+     total cpu time spent up to now is     2460.1 secs
+
+     total energy              =     -55.21299034 Ry
+     estimated scf accuracy    <       0.48925544 Ry
+
+     iteration #179     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.606E+00 0.000E+00
+
+     total cpu time spent up to now is     2468.5 secs
+
+     total energy              =     -55.25543821 Ry
+     estimated scf accuracy    <       0.81407128 Ry
+
+     iteration #180     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  1.084E+00 0.000E+00
+
+     total cpu time spent up to now is     2477.1 secs
+
+     total energy              =     -55.30616003 Ry
+     estimated scf accuracy    <       0.82581104 Ry
+
+     iteration #181     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  4.300E-01 0.000E+00
+
+     total cpu time spent up to now is     2485.7 secs
+
+     total energy              =     -55.46352065 Ry
+     estimated scf accuracy    <       0.29858262 Ry
+
+     iteration #182     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  3.173E-01 0.000E+00
+
+     total cpu time spent up to now is     2494.2 secs
+
+     total energy              =     -55.49462490 Ry
+     estimated scf accuracy    <       0.15920038 Ry
+
+     iteration #183     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  2.988E-01 0.000E+00
+
+     total cpu time spent up to now is     2502.7 secs
+
+     total energy              =     -55.51100668 Ry
+     estimated scf accuracy    <       0.05019335 Ry
+
+     iteration #184     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  3.510E-01 0.000E+00
+
+     total cpu time spent up to now is     2511.1 secs
+
+     total energy              =     -55.50441470 Ry
+     estimated scf accuracy    <       0.11968316 Ry
+
+     iteration #185     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.684E-01 0.000E+00
+
+     total cpu time spent up to now is     2519.5 secs
+
+     total energy              =     -55.50770673 Ry
+     estimated scf accuracy    <       0.04617631 Ry
+
+     iteration #186     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  5.528E-01 0.000E+00
+
+     total cpu time spent up to now is     2528.0 secs
+
+     total energy              =     -55.48880334 Ry
+     estimated scf accuracy    <       0.08802861 Ry
+
+     iteration #187     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  3.521E-01 0.000E+00
+
+     total cpu time spent up to now is     2536.5 secs
+
+     total energy              =     -55.51325174 Ry
+     estimated scf accuracy    <       0.25813035 Ry
+
+     iteration #188     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  5.183E-01 0.000E+00
+
+     total cpu time spent up to now is     2544.8 secs
+
+     total energy              =     -55.48113109 Ry
+     estimated scf accuracy    <       0.12286712 Ry
+
+     iteration #189     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  4.189E-01 0.000E+00
+
+     total cpu time spent up to now is     2553.3 secs
+
+     total energy              =     -55.50167642 Ry
+     estimated scf accuracy    <       0.09644852 Ry
+
+     iteration #190     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  4.199E-01 0.000E+00
+
+     total cpu time spent up to now is     2561.7 secs
+
+     total energy              =     -55.50302488 Ry
+     estimated scf accuracy    <       0.09991075 Ry
+
+     iteration #191     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.742E-01 0.000E+00
+
+     total cpu time spent up to now is     2570.0 secs
+
+     total energy              =     -55.50961211 Ry
+     estimated scf accuracy    <       0.09331144 Ry
+
+     iteration #192     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  4.360E-01 0.000E+00
+
+     total cpu time spent up to now is     2578.5 secs
+
+     total energy              =     -55.50312344 Ry
+     estimated scf accuracy    <       0.15096038 Ry
+
+     iteration #193     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  4.302E-01 0.000E+00
+
+     total cpu time spent up to now is     2586.9 secs
+
+     total energy              =     -55.50187854 Ry
+     estimated scf accuracy    <       0.10330874 Ry
+
+     iteration #194     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  6.144E-01 0.000E+00
+
+     total cpu time spent up to now is     2595.2 secs
+
+     total energy              =     -55.46514747 Ry
+     estimated scf accuracy    <       0.05844941 Ry
+
+     iteration #195     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  6.234E-01 0.000E+00
+
+     total cpu time spent up to now is     2603.8 secs
+
+     total energy              =     -55.48105500 Ry
+     estimated scf accuracy    <       0.19637604 Ry
+
+     iteration #196     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  4.670E-01 0.000E+00
+
+     total cpu time spent up to now is     2611.9 secs
+
+     total energy              =     -55.49402393 Ry
+     estimated scf accuracy    <       0.15425932 Ry
+
+     iteration #197     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  4.576E-01 0.000E+00
+
+     total cpu time spent up to now is     2620.5 secs
+
+     total energy              =     -55.50539396 Ry
+     estimated scf accuracy    <       0.15075442 Ry
+
+     iteration #198     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  4.232E-01 0.000E+00
+
+     total cpu time spent up to now is     2628.8 secs
+
+     total energy              =     -55.50690985 Ry
+     estimated scf accuracy    <       0.09885061 Ry
+
+     iteration #199     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  4.029E-01 0.000E+00
+
+     total cpu time spent up to now is     2637.1 secs
+
+     total energy              =     -55.51429937 Ry
+     estimated scf accuracy    <       0.07815124 Ry
+
+     iteration #200     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  4.448E-01 0.000E+00
+
+     total cpu time spent up to now is     2645.3 secs
+
+     total energy              =     -55.50592790 Ry
+     estimated scf accuracy    <       0.14461742 Ry
+
+     iteration #201     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  4.514E-01 0.000E+00
+
+     total cpu time spent up to now is     2653.6 secs
+
+     total energy              =     -55.51060113 Ry
+     estimated scf accuracy    <       0.09957507 Ry
+
+     iteration #202     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  5.816E-01 0.000E+00
+
+     total cpu time spent up to now is     2661.9 secs
+
+     total energy              =     -55.48073217 Ry
+     estimated scf accuracy    <       0.13118757 Ry
+
+     iteration #203     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  6.715E-01 0.000E+00
+
+     total cpu time spent up to now is     2670.3 secs
+
+     total energy              =     -55.46778105 Ry
+     estimated scf accuracy    <       0.15483726 Ry
+
+     iteration #204     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  4.129E-01 0.000E+00
+
+     total cpu time spent up to now is     2678.5 secs
+
+     total energy              =     -55.49655822 Ry
+     estimated scf accuracy    <       0.16432194 Ry
+
+     iteration #205     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  3.458E-01 0.000E+00
+
+     total cpu time spent up to now is     2687.0 secs
+
+     total energy              =     -55.51249944 Ry
+     estimated scf accuracy    <       0.07771625 Ry
+
+     iteration #206     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  6.486E-01 0.000E+00
+
+     total cpu time spent up to now is     2695.2 secs
+
+     total energy              =     -55.47052470 Ry
+     estimated scf accuracy    <       0.09973555 Ry
+
+     iteration #207     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  6.154E-01 0.000E+00
+
+     total cpu time spent up to now is     2703.6 secs
+
+     total energy              =     -55.48654638 Ry
+     estimated scf accuracy    <       0.18207686 Ry
+
+     iteration #208     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  8.021E-01 0.000E+00
+
+     total cpu time spent up to now is     2711.6 secs
+
+     total energy              =     -55.44070374 Ry
+     estimated scf accuracy    <       0.19280020 Ry
+
+     iteration #209     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  8.757E-01 0.000E+00
+
+     total cpu time spent up to now is     2719.9 secs
+
+     total energy              =     -55.41868419 Ry
+     estimated scf accuracy    <       0.18730154 Ry
+
+     iteration #210     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  7.011E-01 0.000E+00
+
+     total cpu time spent up to now is     2728.2 secs
+
+     total energy              =     -55.44487423 Ry
+     estimated scf accuracy    <       0.20448167 Ry
+
+     iteration #211     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  6.839E-01 0.000E+00
+
+     total cpu time spent up to now is     2736.4 secs
+
+     total energy              =     -55.44618022 Ry
+     estimated scf accuracy    <       0.21796254 Ry
+
+     iteration #212     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  5.539E-01 0.000E+00
+
+     total cpu time spent up to now is     2744.2 secs
+
+     total energy              =     -55.46873761 Ry
+     estimated scf accuracy    <       0.12251054 Ry
+
+     iteration #213     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.837E-01 0.000E+00
+
+     total cpu time spent up to now is     2752.1 secs
+
+     total energy              =     -55.49976546 Ry
+     estimated scf accuracy    <       0.08388715 Ry
+
+     iteration #214     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  4.392E-01 0.000E+00
+
+     total cpu time spent up to now is     2760.1 secs
+
+     total energy              =     -55.49816637 Ry
+     estimated scf accuracy    <       0.18703430 Ry
+
+     iteration #215     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  5.320E-01 0.000E+00
+
+     total cpu time spent up to now is     2767.9 secs
+
+     total energy              =     -55.48107469 Ry
+     estimated scf accuracy    <       0.08396276 Ry
+
+     iteration #216     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.606E-01 0.000E+00
+
+     total cpu time spent up to now is     2775.8 secs
+
+     total energy              =     -55.49992213 Ry
+     estimated scf accuracy    <       0.10956070 Ry
+
+     iteration #217     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  3.021E-01 0.000E+00
+
+     total cpu time spent up to now is     2783.7 secs
+
+     total energy              =     -55.50649036 Ry
+     estimated scf accuracy    <       0.04484149 Ry
+
+     iteration #218     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.94E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.045E-01 0.000E+00
+
+     total cpu time spent up to now is     2791.5 secs
+
+     total energy              =     -55.50325091 Ry
+     estimated scf accuracy    <       0.02204036 Ry
+
+     iteration #219     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.20E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.418E-01 0.000E+00
+
+     total cpu time spent up to now is     2799.3 secs
+
+     total energy              =     -55.51248176 Ry
+     estimated scf accuracy    <       0.02134210 Ry
+
+     iteration #220     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.13E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  2.437E-01 0.000E+00
+
+     total cpu time spent up to now is     2807.2 secs
+
+     total energy              =     -55.51159824 Ry
+     estimated scf accuracy    <       0.04954337 Ry
+
+     iteration #221     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  2.13E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.552E-01 0.000E+00
+
+     total cpu time spent up to now is     2815.0 secs
+
+     total energy              =     -55.51268596 Ry
+     estimated scf accuracy    <       0.01588079 Ry
+
+     iteration #222     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.59E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.428E-01 0.000E+00
+
+     total cpu time spent up to now is     2822.8 secs
+
+     total energy              =     -55.51036165 Ry
+     estimated scf accuracy    <       0.04593936 Ry
+
+     iteration #223     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.59E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  2.527E-01 0.000E+00
+
+     total cpu time spent up to now is     2830.7 secs
+
+     total energy              =     -55.51497385 Ry
+     estimated scf accuracy    <       0.03317534 Ry
+
+     iteration #224     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.59E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  3.237E-01 0.000E+00
+
+     total cpu time spent up to now is     2838.4 secs
+
+     total energy              =     -55.49385501 Ry
+     estimated scf accuracy    <       0.02438214 Ry
+
+     iteration #225     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.59E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  2.591E-01 0.000E+00
+
+     total cpu time spent up to now is     2846.4 secs
+
+     total energy              =     -55.49368489 Ry
+     estimated scf accuracy    <       0.08644301 Ry
+
+     iteration #226     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.59E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  2.291E-01 0.000E+00
+
+     total cpu time spent up to now is     2854.5 secs
+
+     total energy              =     -55.50352602 Ry
+     estimated scf accuracy    <       0.06135474 Ry
+
+     iteration #227     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.59E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  2.101E-01 0.000E+00
+
+     total cpu time spent up to now is     2862.3 secs
+
+     total energy              =     -55.51247674 Ry
+     estimated scf accuracy    <       0.01543974 Ry
+
+     iteration #228     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.54E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.091E-01 0.000E+00
+
+     total cpu time spent up to now is     2870.1 secs
+
+     total energy              =     -55.51740496 Ry
+     estimated scf accuracy    <       0.03080005 Ry
+
+     iteration #229     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.54E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.341E-01 0.000E+00
+
+     total cpu time spent up to now is     2877.9 secs
+
+     total energy              =     -55.51751509 Ry
+     estimated scf accuracy    <       0.04255466 Ry
+
+     iteration #230     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.54E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.944E-01 0.000E+00
+
+     total cpu time spent up to now is     2885.6 secs
+
+     total energy              =     -55.51045922 Ry
+     estimated scf accuracy    <       0.04302327 Ry
+
+     iteration #231     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.54E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.824E-01 0.000E+00
+
+     total cpu time spent up to now is     2893.4 secs
+
+     total energy              =     -55.51243861 Ry
+     estimated scf accuracy    <       0.03186472 Ry
+
+     iteration #232     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.54E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.095E-01 0.000E+00
+
+     total cpu time spent up to now is     2901.3 secs
+
+     total energy              =     -55.50463021 Ry
+     estimated scf accuracy    <       0.03183643 Ry
+
+     iteration #233     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.54E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.829E-01 0.000E+00
+
+     total cpu time spent up to now is     2909.1 secs
+
+     total energy              =     -55.51081193 Ry
+     estimated scf accuracy    <       0.01532896 Ry
+
+     iteration #234     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.438E-01 0.000E+00
+
+     total cpu time spent up to now is     2916.9 secs
+
+     total energy              =     -55.50897044 Ry
+     estimated scf accuracy    <       0.05413759 Ry
+
+     iteration #235     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  2.632E-01 0.000E+00
+
+     total cpu time spent up to now is     2924.8 secs
+
+     total energy              =     -55.51105243 Ry
+     estimated scf accuracy    <       0.04170164 Ry
+
+     iteration #236     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.735E-01 0.000E+00
+
+     total cpu time spent up to now is     2932.6 secs
+
+     total energy              =     -55.51306638 Ry
+     estimated scf accuracy    <       0.02827973 Ry
+
+     iteration #237     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.2
+
+     negative rho (up, down):  2.806E-01 0.000E+00
+
+     total cpu time spent up to now is     2940.4 secs
+
+     total energy              =     -55.51373439 Ry
+     estimated scf accuracy    <       0.03155509 Ry
+
+     iteration #238     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.862E-01 0.000E+00
+
+     total cpu time spent up to now is     2948.0 secs
+
+     total energy              =     -55.51373784 Ry
+     estimated scf accuracy    <       0.03226782 Ry
+
+     iteration #239     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.2
+
+     negative rho (up, down):  2.933E-01 0.000E+00
+
+     total cpu time spent up to now is     2955.8 secs
+
+     total energy              =     -55.51397230 Ry
+     estimated scf accuracy    <       0.03823599 Ry
+
+     iteration #240     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  3.073E-01 0.000E+00
+
+     total cpu time spent up to now is     2963.6 secs
+
+     total energy              =     -55.51143228 Ry
+     estimated scf accuracy    <       0.04092376 Ry
+
+     iteration #241     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.2
+
+     negative rho (up, down):  3.064E-01 0.000E+00
+
+     total cpu time spent up to now is     2971.3 secs
+
+     total energy              =     -55.51239307 Ry
+     estimated scf accuracy    <       0.03079571 Ry
+
+     iteration #242     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  3.078E-01 0.000E+00
+
+     total cpu time spent up to now is     2979.0 secs
+
+     total energy              =     -55.51015262 Ry
+     estimated scf accuracy    <       0.02888655 Ry
+
+     iteration #243     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.977E-01 0.000E+00
+
+     total cpu time spent up to now is     2986.9 secs
+
+     total energy              =     -55.51693643 Ry
+     estimated scf accuracy    <       0.03374838 Ry
+
+     iteration #244     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  2.711E-01 0.000E+00
+
+     total cpu time spent up to now is     2994.8 secs
+
+     total energy              =     -55.50255024 Ry
+     estimated scf accuracy    <       0.11230527 Ry
+
+     iteration #245     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  2.831E-01 0.000E+00
+
+     total cpu time spent up to now is     3002.9 secs
+
+     total energy              =     -55.51555765 Ry
+     estimated scf accuracy    <       0.06495845 Ry
+
+     iteration #246     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.082E-01 0.000E+00
+
+     total cpu time spent up to now is     3010.6 secs
+
+     total energy              =     -55.51250499 Ry
+     estimated scf accuracy    <       0.04373806 Ry
+
+     iteration #247     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.805E-01 0.000E+00
+
+     total cpu time spent up to now is     3018.6 secs
+
+     total energy              =     -55.51319759 Ry
+     estimated scf accuracy    <       0.04556014 Ry
+
+     iteration #248     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  3.853E-01 0.000E+00
+
+     total cpu time spent up to now is     3026.5 secs
+
+     total energy              =     -55.48384898 Ry
+     estimated scf accuracy    <       0.08061430 Ry
+
+     iteration #249     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  3.198E-01 0.000E+00
+
+     total cpu time spent up to now is     3034.6 secs
+
+     total energy              =     -55.50411480 Ry
+     estimated scf accuracy    <       0.09494285 Ry
+
+     iteration #250     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.527E-01 0.000E+00
+
+     total cpu time spent up to now is     3042.4 secs
+
+     total energy              =     -55.50177345 Ry
+     estimated scf accuracy    <       0.04519698 Ry
+
+     iteration #251     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  3.131E-01 0.000E+00
+
+     total cpu time spent up to now is     3050.3 secs
+
+     total energy              =     -55.51004158 Ry
+     estimated scf accuracy    <       0.08349798 Ry
+
+     iteration #252     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  3.164E-01 0.000E+00
+
+     total cpu time spent up to now is     3058.3 secs
+
+     total energy              =     -55.51018847 Ry
+     estimated scf accuracy    <       0.04379101 Ry
+
+     iteration #253     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.522E-01 0.000E+00
+
+     total cpu time spent up to now is     3066.1 secs
+
+     total energy              =     -55.51433766 Ry
+     estimated scf accuracy    <       0.02456744 Ry
+
+     iteration #254     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  2.115E-01 0.000E+00
+
+     total cpu time spent up to now is     3073.9 secs
+
+     total energy              =     -55.52376150 Ry
+     estimated scf accuracy    <       0.07297195 Ry
+
+     iteration #255     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  3.109E-01 0.000E+00
+
+     total cpu time spent up to now is     3082.0 secs
+
+     total energy              =     -55.48869925 Ry
+     estimated scf accuracy    <       0.11619058 Ry
+
+     iteration #256     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  4.2
+
+     negative rho (up, down):  2.930E-01 0.000E+00
+
+     total cpu time spent up to now is     3090.2 secs
+
+     total energy              =     -55.50237147 Ry
+     estimated scf accuracy    <       0.05545825 Ry
+
+     iteration #257     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  3.320E-01 0.000E+00
+
+     total cpu time spent up to now is     3098.2 secs
+
+     total energy              =     -55.50543238 Ry
+     estimated scf accuracy    <       0.04289792 Ry
+
+     iteration #258     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  3.235E-01 0.000E+00
+
+     total cpu time spent up to now is     3106.1 secs
+
+     total energy              =     -55.51205322 Ry
+     estimated scf accuracy    <       0.07604726 Ry
+
+     iteration #259     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  4.150E-01 0.000E+00
+
+     total cpu time spent up to now is     3113.9 secs
+
+     total energy              =     -55.50204872 Ry
+     estimated scf accuracy    <       0.08401607 Ry
+
+     iteration #260     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.582E-01 0.000E+00
+
+     total cpu time spent up to now is     3121.8 secs
+
+     total energy              =     -55.50903005 Ry
+     estimated scf accuracy    <       0.07575729 Ry
+
+     iteration #261     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  4.990E-01 0.000E+00
+
+     total cpu time spent up to now is     3129.6 secs
+
+     total energy              =     -55.49934049 Ry
+     estimated scf accuracy    <       0.07511417 Ry
+
+     iteration #262     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  4.402E-01 0.000E+00
+
+     total cpu time spent up to now is     3137.6 secs
+
+     total energy              =     -55.49191068 Ry
+     estimated scf accuracy    <       0.26093960 Ry
+
+     iteration #263     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  3.814E-01 0.000E+00
+
+     total cpu time spent up to now is     3145.7 secs
+
+     total energy              =     -55.50994465 Ry
+     estimated scf accuracy    <       0.07183069 Ry
+
+     iteration #264     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  3.269E-01 0.000E+00
+
+     total cpu time spent up to now is     3153.7 secs
+
+     total energy              =     -55.51867560 Ry
+     estimated scf accuracy    <       0.05182865 Ry
+
+     iteration #265     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  2.968E-01 0.000E+00
+
+     total cpu time spent up to now is     3161.7 secs
+
+     total energy              =     -55.51997423 Ry
+     estimated scf accuracy    <       0.06205018 Ry
+
+     iteration #266     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  2.415E-01 0.000E+00
+
+     total cpu time spent up to now is     3169.6 secs
+
+     total energy              =     -55.52239894 Ry
+     estimated scf accuracy    <       0.04929676 Ry
+
+     iteration #267     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.173E-01 0.000E+00
+
+     total cpu time spent up to now is     3177.4 secs
+
+     total energy              =     -55.52098883 Ry
+     estimated scf accuracy    <       0.03086725 Ry
+
+     iteration #268     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.260E-01 0.000E+00
+
+     total cpu time spent up to now is     3185.2 secs
+
+     total energy              =     -55.52341501 Ry
+     estimated scf accuracy    <       0.02877377 Ry
+
+     iteration #269     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  2.743E-01 0.000E+00
+
+     total cpu time spent up to now is     3193.2 secs
+
+     total energy              =     -55.51217184 Ry
+     estimated scf accuracy    <       0.11147315 Ry
+
+     iteration #270     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  2.598E-01 0.000E+00
+
+     total cpu time spent up to now is     3201.2 secs
+
+     total energy              =     -55.52500018 Ry
+     estimated scf accuracy    <       0.02935717 Ry
+
+     iteration #271     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.614E-01 0.000E+00
+
+     total cpu time spent up to now is     3209.0 secs
+
+     total energy              =     -55.52689234 Ry
+     estimated scf accuracy    <       0.05486409 Ry
+
+     iteration #272     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.773E-01 0.000E+00
+
+     total cpu time spent up to now is     3216.7 secs
+
+     total energy              =     -55.52435301 Ry
+     estimated scf accuracy    <       0.05033328 Ry
+
+     iteration #273     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  4.626E-01 0.000E+00
+
+     total cpu time spent up to now is     3224.4 secs
+
+     total energy              =     -55.50833123 Ry
+     estimated scf accuracy    <       0.03919446 Ry
+
+     iteration #274     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  4.6
+
+     negative rho (up, down):  2.930E-01 0.000E+00
+
+     total cpu time spent up to now is     3232.7 secs
+
+     total energy              =     -55.52735544 Ry
+     estimated scf accuracy    <       0.19070066 Ry
+
+     iteration #275     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  4.066E-01 0.000E+00
+
+     total cpu time spent up to now is     3240.6 secs
+
+     total energy              =     -55.48458536 Ry
+     estimated scf accuracy    <       0.12842443 Ry
+
+     iteration #276     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  5.192E-01 0.000E+00
+
+     total cpu time spent up to now is     3248.5 secs
+
+     total energy              =     -55.46596285 Ry
+     estimated scf accuracy    <       0.06080851 Ry
+
+     iteration #277     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  4.514E-01 0.000E+00
+
+     total cpu time spent up to now is     3256.6 secs
+
+     total energy              =     -55.47572546 Ry
+     estimated scf accuracy    <       0.09051924 Ry
+
+     iteration #278     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  5.404E-01 0.000E+00
+
+     total cpu time spent up to now is     3264.5 secs
+
+     total energy              =     -55.45656741 Ry
+     estimated scf accuracy    <       0.07724213 Ry
+
+     iteration #279     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  4.160E-01 0.000E+00
+
+     total cpu time spent up to now is     3272.3 secs
+
+     total energy              =     -55.47937452 Ry
+     estimated scf accuracy    <       0.06564594 Ry
+
+     iteration #280     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  4.351E-01 0.000E+00
+
+     total cpu time spent up to now is     3280.3 secs
+
+     total energy              =     -55.48193806 Ry
+     estimated scf accuracy    <       0.08590694 Ry
+
+     iteration #281     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.2
+
+     negative rho (up, down):  5.119E-01 0.000E+00
+
+     total cpu time spent up to now is     3288.1 secs
+
+     total energy              =     -55.46871078 Ry
+     estimated scf accuracy    <       0.06469781 Ry
+
+     iteration #282     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  3.944E-01 0.000E+00
+
+     total cpu time spent up to now is     3296.0 secs
+
+     total energy              =     -55.48686162 Ry
+     estimated scf accuracy    <       0.14357119 Ry
+
+     iteration #283     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  4.791E-01 0.000E+00
+
+     total cpu time spent up to now is     3304.0 secs
+
+     total energy              =     -55.45608740 Ry
+     estimated scf accuracy    <       0.07868289 Ry
+
+     iteration #284     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  4.355E-01 0.000E+00
+
+     total cpu time spent up to now is     3311.9 secs
+
+     total energy              =     -55.47737462 Ry
+     estimated scf accuracy    <       0.09111231 Ry
+
+     iteration #285     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.759E-01 0.000E+00
+
+     total cpu time spent up to now is     3319.8 secs
+
+     total energy              =     -55.48809047 Ry
+     estimated scf accuracy    <       0.05006874 Ry
+
+     iteration #286     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.53E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.557E-01 0.000E+00
+
+     total cpu time spent up to now is     3327.7 secs
+
+     total energy              =     -55.48301594 Ry
+     estimated scf accuracy    <       0.01169548 Ry
+
+     iteration #287     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.17E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  4.164E-01 0.000E+00
+
+     total cpu time spent up to now is     3335.6 secs
+
+     total energy              =     -55.47921600 Ry
+     estimated scf accuracy    <       0.05042096 Ry
+
+     iteration #288     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.17E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  4.441E-01 0.000E+00
+
+     total cpu time spent up to now is     3343.4 secs
+
+     total energy              =     -55.47756325 Ry
+     estimated scf accuracy    <       0.07962541 Ry
+
+     iteration #289     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.17E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.937E-01 0.000E+00
+
+     total cpu time spent up to now is     3351.2 secs
+
+     total energy              =     -55.48562833 Ry
+     estimated scf accuracy    <       0.05917464 Ry
+
+     iteration #290     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.17E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.862E-01 0.000E+00
+
+     total cpu time spent up to now is     3359.1 secs
+
+     total energy              =     -55.48489576 Ry
+     estimated scf accuracy    <       0.03177000 Ry
+
+     iteration #291     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.17E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  3.738E-01 0.000E+00
+
+     total cpu time spent up to now is     3366.9 secs
+
+     total energy              =     -55.48716643 Ry
+     estimated scf accuracy    <       0.03336631 Ry
+
+     iteration #292     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.17E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  3.179E-01 0.000E+00
+
+     total cpu time spent up to now is     3374.6 secs
+
+     total energy              =     -55.49295421 Ry
+     estimated scf accuracy    <       0.03091560 Ry
+
+     iteration #293     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.17E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  3.806E-01 0.000E+00
+
+     total cpu time spent up to now is     3382.5 secs
+
+     total energy              =     -55.48147476 Ry
+     estimated scf accuracy    <       0.04990978 Ry
+
+     iteration #294     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.17E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  3.619E-01 0.000E+00
+
+     total cpu time spent up to now is     3390.4 secs
+
+     total energy              =     -55.48699605 Ry
+     estimated scf accuracy    <       0.02257968 Ry
+
+     iteration #295     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.17E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.891E-01 0.000E+00
+
+     total cpu time spent up to now is     3398.1 secs
+
+     total energy              =     -55.49981540 Ry
+     estimated scf accuracy    <       0.02129542 Ry
+
+     iteration #296     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.17E-04,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.627E-01 0.000E+00
+
+     total cpu time spent up to now is     3405.9 secs
+
+     total energy              =     -55.50260070 Ry
+     estimated scf accuracy    <       0.01142677 Ry
+
+     iteration #297     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.14E-04,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.442E-01 0.000E+00
+
+     total cpu time spent up to now is     3413.5 secs
+
+     total energy              =     -55.50077521 Ry
+     estimated scf accuracy    <       0.01063349 Ry
+
+     iteration #298     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.06E-04,  avg # of iterations =  4.0
+
+     negative rho (up, down):  2.481E-01 0.000E+00
+
+     total cpu time spent up to now is     3421.5 secs
+
+     total energy              =     -55.50068280 Ry
+     estimated scf accuracy    <       0.02864628 Ry
+
+     iteration #299     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.06E-04,  avg # of iterations =  3.6
+
+     negative rho (up, down):  2.755E-01 0.000E+00
+
+     total cpu time spent up to now is     3429.3 secs
+
+     total energy              =     -55.49611107 Ry
+     estimated scf accuracy    <       0.03835830 Ry
+
+     iteration #300     ecut=    60.00 Ry     beta= 0.30
+     CG style diagonalization
+     ethr =  1.06E-04,  avg # of iterations =  3.8
+
+     negative rho (up, down):  2.666E-01 0.000E+00
+
+     total cpu time spent up to now is     3437.3 secs
+
+     total energy              =     -55.49932415 Ry
+     estimated scf accuracy    <       0.01178839 Ry
+
+     End of self-consistent calculation
+
+     convergence NOT achieved after 300 iterations: stopping
+
+     Writing output data file ./tmp_N2c/N2c.save/
+     Message from routine punch:
+     wavefunctions written to file
+
+     init_run     :      5.52s CPU      6.14s WALL (       1 calls)
+     electrons    :   3208.09s CPU   3410.23s WALL (       2 calls)
+     update_pot   :      3.62s CPU      3.92s WALL (       1 calls)
+     forces       :      5.03s CPU      5.49s WALL (       1 calls)
+     stress       :      8.99s CPU      9.91s WALL (       1 calls)
+
+     Called by init_run:
+     wfcinit      :      0.38s CPU      0.39s WALL (       1 calls)
+     potinit      :      3.08s CPU      3.43s WALL (       1 calls)
+     hinit0       :      0.73s CPU      0.79s WALL (       1 calls)
+
+     Called by electrons:
+     c_bands      :    539.15s CPU    540.77s WALL (     402 calls)
+     sum_band     :    537.44s CPU    596.32s WALL (     402 calls)
+     v_of_rho     :   1386.91s CPU   1469.28s WALL (     404 calls)
+     newd         :    348.37s CPU    407.06s WALL (     404 calls)
+     PAW_pot      :     26.08s CPU     26.14s WALL (     405 calls)
+     mix_rho      :    237.07s CPU    237.66s WALL (     402 calls)
+
+     Called by c_bands:
+     init_us_2    :      4.51s CPU      4.53s WALL (     806 calls)
+     rcgdiagg     :    439.39s CPU    440.58s WALL (     402 calls)
+     wfcrot       :     97.68s CPU     97.94s WALL (     401 calls)
+
+     Called by *cgdiagg:
+     h_psi        :    501.63s CPU    502.93s WALL (    5775 calls)
+     s_psi        :     12.92s CPU     12.98s WALL (   11149 calls)
+
+     Called by h_psi:
+     h_psi:calbec :     15.39s CPU     15.45s WALL (    5775 calls)
+     vloc_psi     :    475.98s CPU    477.19s WALL (    5775 calls)
+     add_vuspsi   :      9.25s CPU      9.29s WALL (    5775 calls)
+     hs_1psi      :    415.37s CPU    416.46s WALL (    5374 calls)
+     s_1psi       :     15.49s CPU     15.54s WALL (    5374 calls)
+
+     General routines
+     calbec       :     29.25s CPU     29.36s WALL (   11557 calls)
+     fft          :    845.24s CPU    847.27s WALL (    4463 calls)
+     ffts         :     39.91s CPU     40.01s WALL (     806 calls)
+     fftw         :    392.31s CPU    393.28s WALL (   14362 calls)
+     interpolate  :    111.82s CPU    112.14s WALL (     404 calls)
+     davcio       :      0.00s CPU      0.06s WALL (      19 calls)
+
+
+     PWSCF        :  53m52.81s CPU  57m17.52s WALL
+
+
+   This run was terminated on:   1: 9:23  17Dec2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=
+Note: The following floating-point exceptions are signalling: IEEE_DENORMAL
+STOP 2

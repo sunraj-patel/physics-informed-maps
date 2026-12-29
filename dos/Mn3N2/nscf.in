@@ -1,0 +1,50 @@
+&CONTROL
+    calculation = 'nscf'
+    pseudo_dir = '/scratch/sunraj/Mn3N2/pseudo/'
+    outdir = '/scratch/sunraj/dos_set/Mn3N2/tmp/'
+    prefix = 'Mn3N2'
+    verbosity     = 'low'
+/
+&SYSTEM
+    ibrav    = 0
+    nat=10
+    ntyp=3
+    occupations = 'tetrahedra_opt'
+    ecutwfc=70
+    ecutrho=560
+    nspin=2
+    starting_magnetization(1)=0.7
+    starting_magnetization(2)=-0.7
+    nbnd = 80
+/
+&ELECTRONS
+    conv_thr = 1.0d-10
+    electron_maxstep=200
+    mixing_beta=0.10
+    mixing_mode='local-TF'
+    mixing_ndim=8
+    diagonalization='david'
+    startingpot='atomic'
+    startingwfc='atomic'
+/
+ATOMIC_SPECIES
+Mn1 54.938 Mn.pbesol-spn-kjpaw_psl.0.3.1.UPF
+Mn2 54.938 Mn.pbesol-spn-kjpaw_psl.0.3.1.UPF
+N   14.007 N.pbesol-n-kjpaw_psl.1.0.0.UPF
+ATOMIC_POSITIONS (crystal)
+Mn1 0.5000000000 0.5000000000 0.1654763939
+Mn1 0.0000000000 0.0000000000 0.3395313166
+Mn1 0.0000000000 0.0000000000 0.9985754082
+Mn2 0.0000000000 0.0000000000 0.6655436348
+Mn2 0.5000000000 0.5000000000 0.8395130578
+Mn2 0.5000000000 0.5000000000 0.4986418871
+N   0.5000000000 0.5000000000 0.3368416506
+N   0.0000000000 0.0000000000 0.1595256866
+N   0.0000000000 0.0000000000 0.8368333470
+N   0.5000000000 0.5000000000 0.6595176172
+K_POINTS (automatic)
+16 16 10 0 0 0
+CELL_PARAMETERS (angstrom)
+2.810184632000 0.000000000000 0.000000000000
+0.000000000000 2.810184632000 0.000000000000
+0.000000000000 0.000000000000 11.707135349000

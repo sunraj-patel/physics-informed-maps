@@ -1,0 +1,814 @@
+
+     Program PWSCF v.7.3.1 starts on 29Nov2026 at  1:41:56 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI), running on    16 processors
+
+     MPI processes distributed on     1 nodes
+     92923 MiB available memory on the printing compute node when the environment starts
+
+     Reading input from scf.in
+
+     Current dimensions of program PWSCF are:
+     Max number of different atomic species (ntypx) = 10
+     Max number of k-points (npk) =  40000
+     Max angular momentum in pseudopotentials (lmaxx) =  4
+     file Mn.pbesol-spn-kjpaw_psl.0.3.1.UPF: wavefunction(s)  3P 3D renormalized
+     file Mn.pbesol-spn-kjpaw_psl.0.3.1.UPF: wavefunction(s)  3P 3D renormalized
+     file N.pbesol-n-kjpaw_psl.1.0.0.UPF: wavefunction(s)  2S renormalized
+     Message from routine setup:
+     using ibrav=0 with symmetry is DISCOURAGED, use correct ibrav instead
+
+     K-points division:     npool     =       8
+     R & G space division:  proc/nbgrp/npool/nimage =       2
+     Subspace diagonalization in iterative solution of the eigenvalue problem:
+     a serial algorithm will be used
+
+
+     Parallelization info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Min         624     311     92                69763    24634    4098
+     Max         633     322     93                69764    24635    4103
+     Sum        1257     633    185               139527    49269    8201
+
+     Using Slab Decomposition
+
+
+
+     bravais-lattice index     =            0
+     lattice parameter (alat)  =       5.3105  a.u.
+     unit-cell volume          =     623.9028 (a.u.)^3
+     number of atoms/cell      =           10
+     number of atomic types    =            3
+     number of electrons       =       110.00
+     number of Kohn-Sham states=           80
+     kinetic-energy cutoff     =      70.0000  Ry
+     charge density cutoff     =     560.0000  Ry
+     scf convergence threshold =      1.0E-10
+     mixing beta               =       0.1000
+     number of iterations used =            8  local-TF  mixing
+     Exchange-correlation= SLA  PW   PSX  PSC
+                           (   1   4  10   8   0   0   0)
+
+     celldm(1)=   5.310479  celldm(2)=   0.000000  celldm(3)=   0.000000
+     celldm(4)=   0.000000  celldm(5)=   0.000000  celldm(6)=   0.000000
+
+     crystal axes: (cart. coord. in units of alat)
+               a(1) = (   1.000000   0.000000   0.000000 )  
+               a(2) = (   0.000000   1.000000   0.000000 )  
+               a(3) = (   0.000000   0.000000   4.165967 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/alat)
+               b(1) = (  1.000000  0.000000  0.000000 )  
+               b(2) = (  0.000000  1.000000  0.000000 )  
+               b(3) = (  0.000000  0.000000  0.240040 )  
+
+
+     PseudoPot. # 1 for Mn read from file:
+     /scratch/sunraj/Mn3N2/pseudo/Mn.pbesol-spn-kjpaw_psl.0.3.1.UPF
+     MD5 check sum: e62003b7444c569e3c3c2eb3f0182a71
+     Pseudo is Projector augmented-wave + core cor, Zval = 15.0
+     Generated using &quot;atomic&quot; code by A. Dal Corso  v.6.3
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1187 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 2 for Mn read from file:
+     /scratch/sunraj/Mn3N2/pseudo/Mn.pbesol-spn-kjpaw_psl.0.3.1.UPF
+     MD5 check sum: e62003b7444c569e3c3c2eb3f0182a71
+     Pseudo is Projector augmented-wave + core cor, Zval = 15.0
+     Generated using &quot;atomic&quot; code by A. Dal Corso  v.6.3
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1187 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 3 for N  read from file:
+     /scratch/sunraj/Mn3N2/pseudo/N.pbesol-n-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: 48ecc4ab5d29f7d3bdae09f74cf45e2a
+     Pseudo is Projector augmented-wave + core cor, Zval =  5.0
+     Generated using &quot;atomic&quot; code by A. Dal Corso  v.6.3
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1085 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     atomic species   valence    mass     pseudopotential
+     Mn1              15.00    54.93800     Mn( 1.00)
+     Mn2              15.00    54.93800     Mn( 1.00)
+     N                 5.00    14.00700     N ( 1.00)
+
+     Starting magnetic structure 
+     atomic species   magnetization
+     Mn1             0.700
+     Mn2            -0.700
+     N               0.000
+
+      8 Sym. Ops. (no inversion) found
+
+
+
+   Cartesian axes
+
+     site n.     atom                  positions (alat units)
+         1        Mn1    tau(   1) = (   0.5000000   0.5000000   0.6893691  )
+         2        Mn1    tau(   2) = (   0.0000000   0.0000000   1.4144761  )
+         3        Mn1    tau(   3) = (   0.0000000   0.0000000   4.1600318  )
+         4        Mn2    tau(   4) = (   0.0000000   0.0000000   2.7726326  )
+         5        Mn2    tau(   5) = (   0.5000000   0.5000000   3.4973834  )
+         6        Mn2    tau(   6) = (   0.5000000   0.5000000   2.0773255  )
+         7        N      tau(   7) = (   0.5000000   0.5000000   1.4032711  )
+         8        N      tau(   8) = (   0.0000000   0.0000000   0.6645787  )
+         9        N      tau(   9) = (   0.0000000   0.0000000   3.4862198  )
+        10        N      tau(  10) = (   0.5000000   0.5000000   2.7475284  )
+
+     number of k points=    84  Marzari-Vanderbilt smearing, width (Ry)=  0.0300
+                       cart. coord. in units 2pi/alat
+        k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   0.0016667
+        k(    2) = (   0.0000000   0.0000000   0.0400067), wk =   0.0033333
+        k(    3) = (   0.0000000   0.0000000   0.0800134), wk =   0.0033333
+        k(    4) = (   0.0000000   0.0000000  -0.1200202), wk =   0.0016667
+        k(    5) = (   0.0000000   0.1000000   0.0000000), wk =   0.0066667
+        k(    6) = (   0.0000000   0.1000000   0.0400067), wk =   0.0133333
+        k(    7) = (   0.0000000   0.1000000   0.0800134), wk =   0.0133333
+        k(    8) = (   0.0000000   0.1000000  -0.1200202), wk =   0.0066667
+        k(    9) = (   0.0000000   0.2000000   0.0000000), wk =   0.0066667
+        k(   10) = (   0.0000000   0.2000000   0.0400067), wk =   0.0133333
+        k(   11) = (   0.0000000   0.2000000   0.0800134), wk =   0.0133333
+        k(   12) = (   0.0000000   0.2000000  -0.1200202), wk =   0.0066667
+        k(   13) = (   0.0000000   0.3000000   0.0000000), wk =   0.0066667
+        k(   14) = (   0.0000000   0.3000000   0.0400067), wk =   0.0133333
+        k(   15) = (   0.0000000   0.3000000   0.0800134), wk =   0.0133333
+        k(   16) = (   0.0000000   0.3000000  -0.1200202), wk =   0.0066667
+        k(   17) = (   0.0000000   0.4000000   0.0000000), wk =   0.0066667
+        k(   18) = (   0.0000000   0.4000000   0.0400067), wk =   0.0133333
+        k(   19) = (   0.0000000   0.4000000   0.0800134), wk =   0.0133333
+        k(   20) = (   0.0000000   0.4000000  -0.1200202), wk =   0.0066667
+        k(   21) = (   0.0000000  -0.5000000   0.0000000), wk =   0.0033333
+        k(   22) = (   0.0000000  -0.5000000   0.0400067), wk =   0.0066667
+        k(   23) = (   0.0000000  -0.5000000   0.0800134), wk =   0.0066667
+        k(   24) = (   0.0000000  -0.5000000  -0.1200202), wk =   0.0033333
+        k(   25) = (   0.1000000   0.1000000   0.0000000), wk =   0.0066667
+        k(   26) = (   0.1000000   0.1000000   0.0400067), wk =   0.0133333
+        k(   27) = (   0.1000000   0.1000000   0.0800134), wk =   0.0133333
+        k(   28) = (   0.1000000   0.1000000  -0.1200202), wk =   0.0066667
+        k(   29) = (   0.1000000   0.2000000   0.0000000), wk =   0.0133333
+        k(   30) = (   0.1000000   0.2000000   0.0400067), wk =   0.0266667
+        k(   31) = (   0.1000000   0.2000000   0.0800134), wk =   0.0266667
+        k(   32) = (   0.1000000   0.2000000  -0.1200202), wk =   0.0133333
+        k(   33) = (   0.1000000   0.3000000   0.0000000), wk =   0.0133333
+        k(   34) = (   0.1000000   0.3000000   0.0400067), wk =   0.0266667
+        k(   35) = (   0.1000000   0.3000000   0.0800134), wk =   0.0266667
+        k(   36) = (   0.1000000   0.3000000  -0.1200202), wk =   0.0133333
+        k(   37) = (   0.1000000   0.4000000   0.0000000), wk =   0.0133333
+        k(   38) = (   0.1000000   0.4000000   0.0400067), wk =   0.0266667
+        k(   39) = (   0.1000000   0.4000000   0.0800134), wk =   0.0266667
+        k(   40) = (   0.1000000   0.4000000  -0.1200202), wk =   0.0133333
+        k(   41) = (   0.1000000  -0.5000000   0.0000000), wk =   0.0066667
+        k(   42) = (   0.1000000  -0.5000000   0.0400067), wk =   0.0133333
+        k(   43) = (   0.1000000  -0.5000000   0.0800134), wk =   0.0133333
+        k(   44) = (   0.1000000  -0.5000000  -0.1200202), wk =   0.0066667
+        k(   45) = (   0.2000000   0.2000000   0.0000000), wk =   0.0066667
+        k(   46) = (   0.2000000   0.2000000   0.0400067), wk =   0.0133333
+        k(   47) = (   0.2000000   0.2000000   0.0800134), wk =   0.0133333
+        k(   48) = (   0.2000000   0.2000000  -0.1200202), wk =   0.0066667
+        k(   49) = (   0.2000000   0.3000000   0.0000000), wk =   0.0133333
+        k(   50) = (   0.2000000   0.3000000   0.0400067), wk =   0.0266667
+        k(   51) = (   0.2000000   0.3000000   0.0800134), wk =   0.0266667
+        k(   52) = (   0.2000000   0.3000000  -0.1200202), wk =   0.0133333
+        k(   53) = (   0.2000000   0.4000000   0.0000000), wk =   0.0133333
+        k(   54) = (   0.2000000   0.4000000   0.0400067), wk =   0.0266667
+        k(   55) = (   0.2000000   0.4000000   0.0800134), wk =   0.0266667
+        k(   56) = (   0.2000000   0.4000000  -0.1200202), wk =   0.0133333
+        k(   57) = (   0.2000000  -0.5000000   0.0000000), wk =   0.0066667
+        k(   58) = (   0.2000000  -0.5000000   0.0400067), wk =   0.0133333
+        k(   59) = (   0.2000000  -0.5000000   0.0800134), wk =   0.0133333
+        k(   60) = (   0.2000000  -0.5000000  -0.1200202), wk =   0.0066667
+        k(   61) = (   0.3000000   0.3000000   0.0000000), wk =   0.0066667
+        k(   62) = (   0.3000000   0.3000000   0.0400067), wk =   0.0133333
+        k(   63) = (   0.3000000   0.3000000   0.0800134), wk =   0.0133333
+        k(   64) = (   0.3000000   0.3000000  -0.1200202), wk =   0.0066667
+        k(   65) = (   0.3000000   0.4000000   0.0000000), wk =   0.0133333
+        k(   66) = (   0.3000000   0.4000000   0.0400067), wk =   0.0266667
+        k(   67) = (   0.3000000   0.4000000   0.0800134), wk =   0.0266667
+        k(   68) = (   0.3000000   0.4000000  -0.1200202), wk =   0.0133333
+        k(   69) = (   0.3000000  -0.5000000   0.0000000), wk =   0.0066667
+        k(   70) = (   0.3000000  -0.5000000   0.0400067), wk =   0.0133333
+        k(   71) = (   0.3000000  -0.5000000   0.0800134), wk =   0.0133333
+        k(   72) = (   0.3000000  -0.5000000  -0.1200202), wk =   0.0066667
+        k(   73) = (   0.4000000   0.4000000   0.0000000), wk =   0.0066667
+        k(   74) = (   0.4000000   0.4000000   0.0400067), wk =   0.0133333
+        k(   75) = (   0.4000000   0.4000000   0.0800134), wk =   0.0133333
+        k(   76) = (   0.4000000   0.4000000  -0.1200202), wk =   0.0066667
+        k(   77) = (   0.4000000  -0.5000000   0.0000000), wk =   0.0066667
+        k(   78) = (   0.4000000  -0.5000000   0.0400067), wk =   0.0133333
+        k(   79) = (   0.4000000  -0.5000000   0.0800134), wk =   0.0133333
+        k(   80) = (   0.4000000  -0.5000000  -0.1200202), wk =   0.0066667
+        k(   81) = (  -0.5000000  -0.5000000   0.0000000), wk =   0.0016667
+        k(   82) = (  -0.5000000  -0.5000000   0.0400067), wk =   0.0033333
+        k(   83) = (  -0.5000000  -0.5000000   0.0800134), wk =   0.0033333
+        k(   84) = (  -0.5000000  -0.5000000  -0.1200202), wk =   0.0016667
+
+     Dense  grid:   139527 G-vectors     FFT dimensions: (  45,  45, 180)
+
+     Smooth grid:    49269 G-vectors     FFT dimensions: (  30,  30, 120)
+
+     Estimated max dynamical RAM per process >     197.97 MB
+
+     Estimated total dynamical RAM >       2.63 GB
+
+     Check: negative core charge=   -0.000014
+     Generating pointlists ...
+     new r_m :   0.2766 (alat units)  1.4688 (a.u.) for type    1
+     new r_m :   0.2765 (alat units)  1.4681 (a.u.) for type    2
+     new r_m :   0.2765 (alat units)  1.4681 (a.u.) for type    3
+
+     Initial potential from superposition of free atoms
+
+     starting charge     109.9972, renormalised to     110.0000
+     Starting wfcs are   76 atomic +    4 random wfcs
+     Checking if some PAW data can be deallocated... 
+
+     total cpu time spent up to now is       59.2 secs
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  1.00E-02,  avg # of iterations =  5.4
+
+     total cpu time spent up to now is      244.1 secs
+
+     total energy              =   -1813.34667468 Ry
+     estimated scf accuracy    <       8.25570003 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    27.89 Bohr mag/cell
+
+     iteration #  2     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  7.51E-03,  avg # of iterations =  1.0
+
+     total cpu time spent up to now is      367.2 secs
+
+     total energy              =   -1815.58214995 Ry
+     estimated scf accuracy    <       6.51726327 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    27.46 Bohr mag/cell
+
+     iteration #  3     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  5.92E-03,  avg # of iterations =  1.4
+
+     total cpu time spent up to now is      506.0 secs
+
+     total energy              =   -1816.66523737 Ry
+     estimated scf accuracy    <       1.75790923 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    20.63 Bohr mag/cell
+
+     iteration #  4     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  1.60E-03,  avg # of iterations =  1.3
+
+     negative rho (up, down):  1.589E-04 2.246E-04
+
+     total cpu time spent up to now is      642.8 secs
+
+     total energy              =   -1816.86639392 Ry
+     estimated scf accuracy    <       2.14267626 Ry
+
+     total magnetization       =    -0.00 Bohr mag/cell
+     absolute magnetization    =    20.39 Bohr mag/cell
+
+     iteration #  5     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  1.60E-03,  avg # of iterations =  1.6
+
+     negative rho (up, down):  3.102E-04 3.960E-04
+
+     total cpu time spent up to now is      784.1 secs
+
+     total energy              =   -1817.08959793 Ry
+     estimated scf accuracy    <       0.26727128 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    18.17 Bohr mag/cell
+
+     iteration #  6     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  2.43E-04,  avg # of iterations =  5.1
+
+     total cpu time spent up to now is      953.0 secs
+
+     total energy              =   -1817.05082285 Ry
+     estimated scf accuracy    <       0.26149969 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    16.85 Bohr mag/cell
+
+     iteration #  7     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  2.38E-04,  avg # of iterations =  2.8
+
+     total cpu time spent up to now is     1123.9 secs
+
+     total energy              =   -1817.09625156 Ry
+     estimated scf accuracy    <       0.63868693 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    14.98 Bohr mag/cell
+
+     iteration #  8     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  2.38E-04,  avg # of iterations =  1.0
+
+     total cpu time spent up to now is     1262.4 secs
+
+     total energy              =   -1817.12288381 Ry
+     estimated scf accuracy    <       0.02626021 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.69 Bohr mag/cell
+
+     iteration #  9     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  2.39E-05,  avg # of iterations =  6.2
+
+     total cpu time spent up to now is     1433.8 secs
+
+     total energy              =   -1817.12408202 Ry
+     estimated scf accuracy    <       0.07811446 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.90 Bohr mag/cell
+
+     iteration # 10     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  2.39E-05,  avg # of iterations =  1.1
+
+     total cpu time spent up to now is     1577.6 secs
+
+     total energy              =   -1817.12195386 Ry
+     estimated scf accuracy    <       0.02759791 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.74 Bohr mag/cell
+
+     iteration # 11     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  2.39E-05,  avg # of iterations =  1.3
+
+     total cpu time spent up to now is     1719.7 secs
+
+     total energy              =   -1817.12596545 Ry
+     estimated scf accuracy    <       0.01545868 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.48 Bohr mag/cell
+
+     iteration # 12     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  1.41E-05,  avg # of iterations =  1.2
+
+     total cpu time spent up to now is     1862.2 secs
+
+     total energy              =   -1817.12577947 Ry
+     estimated scf accuracy    <       0.01193888 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.41 Bohr mag/cell
+
+     iteration # 13     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  1.09E-05,  avg # of iterations =  1.5
+
+     total cpu time spent up to now is     2004.0 secs
+
+     total energy              =   -1817.12585871 Ry
+     estimated scf accuracy    <       0.00291392 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.33 Bohr mag/cell
+
+     iteration # 14     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  2.65E-06,  avg # of iterations =  3.6
+
+     total cpu time spent up to now is     2175.2 secs
+
+     total energy              =   -1817.12609524 Ry
+     estimated scf accuracy    <       0.00014008 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.27 Bohr mag/cell
+
+     iteration # 15     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  1.27E-07,  avg # of iterations =  4.3
+
+     total cpu time spent up to now is     2354.7 secs
+
+     total energy              =   -1817.12613230 Ry
+     estimated scf accuracy    <       0.00004131 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.28 Bohr mag/cell
+
+     iteration # 16     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.7
+
+     total cpu time spent up to now is     2529.3 secs
+
+     total energy              =   -1817.12613987 Ry
+     estimated scf accuracy    <       0.00002455 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.27 Bohr mag/cell
+
+     iteration # 17     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  2.23E-08,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is     2708.7 secs
+
+     total energy              =   -1817.12614722 Ry
+     estimated scf accuracy    <       0.00000692 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.26 Bohr mag/cell
+
+     iteration # 18     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  6.29E-09,  avg # of iterations =  2.1
+
+     total cpu time spent up to now is     2894.6 secs
+
+     total energy              =   -1817.12614945 Ry
+     estimated scf accuracy    <       0.00000345 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.27 Bohr mag/cell
+
+     iteration # 19     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  3.13E-09,  avg # of iterations =  1.9
+
+     total cpu time spent up to now is     3058.4 secs
+
+     total energy              =   -1817.12615022 Ry
+     estimated scf accuracy    <       0.00000234 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.27 Bohr mag/cell
+
+     iteration # 20     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  2.12E-09,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is     3235.1 secs
+
+     total energy              =   -1817.12615120 Ry
+     estimated scf accuracy    <       0.00000070 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.26 Bohr mag/cell
+
+     iteration # 21     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  6.35E-10,  avg # of iterations =  2.3
+
+     total cpu time spent up to now is     3418.3 secs
+
+     total energy              =   -1817.12615137 Ry
+     estimated scf accuracy    <       0.00000046 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.26 Bohr mag/cell
+
+     iteration # 22     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  4.21E-10,  avg # of iterations =  2.1
+
+     total cpu time spent up to now is     3611.1 secs
+
+     total energy              =   -1817.12615157 Ry
+     estimated scf accuracy    <       0.00000036 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.27 Bohr mag/cell
+
+     iteration # 23     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  3.23E-10,  avg # of iterations =  2.2
+
+     total cpu time spent up to now is     3797.6 secs
+
+     total energy              =   -1817.12615174 Ry
+     estimated scf accuracy    <       0.00000014 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.26 Bohr mag/cell
+
+     iteration # 24     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  1.31E-10,  avg # of iterations =  2.7
+
+     total cpu time spent up to now is     3985.2 secs
+
+     total energy              =   -1817.12615182 Ry
+     estimated scf accuracy    <       0.00000008 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.26 Bohr mag/cell
+
+     iteration # 25     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  7.56E-11,  avg # of iterations =  2.2
+
+     total cpu time spent up to now is     4174.8 secs
+
+     total energy              =   -1817.12615186 Ry
+     estimated scf accuracy    <       0.00000005 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.26 Bohr mag/cell
+
+     iteration # 26     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  4.11E-11,  avg # of iterations =  1.5
+
+     total cpu time spent up to now is     4295.8 secs
+
+     total energy              =   -1817.12615188 Ry
+     estimated scf accuracy    <       0.00000003 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.26 Bohr mag/cell
+
+     iteration # 27     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  2.29E-11,  avg # of iterations =  2.1
+
+     total cpu time spent up to now is     4391.6 secs
+
+     total energy              =   -1817.12615190 Ry
+     estimated scf accuracy    <          8.3E-09 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.26 Bohr mag/cell
+
+     iteration # 28     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  7.53E-12,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is     4485.7 secs
+
+     total energy              =   -1817.12615192 Ry
+     estimated scf accuracy    <          6.9E-09 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.26 Bohr mag/cell
+
+     iteration # 29     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  6.25E-12,  avg # of iterations =  1.3
+
+     total cpu time spent up to now is     4569.6 secs
+
+     total energy              =   -1817.12615193 Ry
+     estimated scf accuracy    <          3.2E-09 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.26 Bohr mag/cell
+
+     iteration # 30     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  2.88E-12,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is     4667.4 secs
+
+     total energy              =   -1817.12615194 Ry
+     estimated scf accuracy    <          1.5E-09 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.26 Bohr mag/cell
+
+     iteration # 31     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  1.32E-12,  avg # of iterations =  1.3
+
+     total cpu time spent up to now is     4750.6 secs
+
+     total energy              =   -1817.12615194 Ry
+     estimated scf accuracy    <          1.1E-09 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.26 Bohr mag/cell
+
+     iteration # 32     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  1.04E-12,  avg # of iterations =  1.3
+
+     total cpu time spent up to now is     4833.0 secs
+
+     total energy              =   -1817.12615195 Ry
+     estimated scf accuracy    <          7.7E-10 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.26 Bohr mag/cell
+
+     iteration # 33     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  6.99E-13,  avg # of iterations =  1.3
+
+     total cpu time spent up to now is     4915.6 secs
+
+     total energy              =   -1817.12615195 Ry
+     estimated scf accuracy    <          5.9E-10 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.26 Bohr mag/cell
+
+     iteration # 34     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  5.40E-13,  avg # of iterations =  1.1
+
+     total cpu time spent up to now is     4987.5 secs
+
+     total energy              =   -1817.12615196 Ry
+     estimated scf accuracy    <          5.5E-10 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.26 Bohr mag/cell
+
+     iteration # 35     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  5.02E-13,  avg # of iterations =  1.0
+
+     total cpu time spent up to now is     5054.4 secs
+
+     total energy              =   -1817.12615196 Ry
+     estimated scf accuracy    <          4.1E-10 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.26 Bohr mag/cell
+
+     iteration # 36     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  3.71E-13,  avg # of iterations =  1.1
+
+     total cpu time spent up to now is     5125.1 secs
+
+     total energy              =   -1817.12615196 Ry
+     estimated scf accuracy    <          3.3E-10 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.26 Bohr mag/cell
+
+     iteration # 37     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  2.98E-13,  avg # of iterations =  1.1
+
+     total cpu time spent up to now is     5199.3 secs
+
+     total energy              =   -1817.12615197 Ry
+     estimated scf accuracy    <          2.1E-10 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.26 Bohr mag/cell
+
+     iteration # 38     ecut=    70.00 Ry     beta= 0.10
+     Davidson diagonalization with overlap
+     ethr =  1.93E-13,  avg # of iterations =  2.0
+
+     Magnetic moment per site  (integrated on atomic sphere of radius R)
+     atom   1 (R=0.277)  charge= 11.8170  magn=  2.0743
+     atom   2 (R=0.277)  charge= 11.8131  magn=  2.1892
+     atom   3 (R=0.277)  charge= 11.8179  magn=  2.1235
+     atom   4 (R=0.276)  charge= 11.8151  magn= -2.0728
+     atom   5 (R=0.276)  charge= 11.8096  magn= -2.1874
+     atom   6 (R=0.276)  charge= 11.8146  magn= -2.1227
+     atom   7 (R=0.276)  charge=  4.0856  magn=  0.0153
+     atom   8 (R=0.276)  charge=  4.0667  magn=  0.0064
+     atom   9 (R=0.276)  charge=  4.0857  magn= -0.0152
+     atom  10 (R=0.276)  charge=  4.0667  magn= -0.0064
+
+     total cpu time spent up to now is     5282.8 secs
+
+     End of self-consistent calculation
+
+     Number of k-points >= 100: set verbosity='high' to print the bands.
+
+     the Fermi energy is    17.6715 ev
+
+!    total energy              =   -1817.12615197 Ry
+     total all-electron energy =    -14327.109609 Ry
+     estimated scf accuracy    <          5.3E-11 Ry
+     smearing contrib. (-TS)   =       0.00530265 Ry
+     internal energy E=F+TS    =   -1817.13145462 Ry
+
+     The total energy is F=E-TS. E is the sum of the following terms:
+     one-electron contribution =    -516.38001057 Ry
+     hartree contribution      =     341.23215895 Ry
+     xc contribution           =    -189.31626543 Ry
+     ewald contribution        =    -967.76514455 Ry
+     one-center paw contrib.   =    -484.90219302 Ry
+
+     total magnetization       =     0.00 Bohr mag/cell
+     absolute magnetization    =    15.26 Bohr mag/cell
+
+     convergence has been achieved in  38 iterations
+
+     Writing all to output data dir /scratch/sunraj/dos_set/Mn3N2/tmp/Mn3N2.save/ :
+     XML data file, charge density, pseudopotentials, collected wavefunctions
+
+     init_run     :     50.75s CPU     53.90s WALL (       1 calls)
+     electrons    :   4713.68s CPU   5223.76s WALL (       1 calls)
+
+     Called by init_run:
+     wfcinit      :     44.43s CPU     46.76s WALL (       1 calls)
+     potinit      :      2.05s CPU      2.30s WALL (       1 calls)
+     hinit0       :      1.11s CPU      1.13s WALL (       1 calls)
+
+     Called by electrons:
+     c_bands      :   4085.79s CPU   4531.95s WALL (      38 calls)
+     sum_band     :    537.14s CPU    587.72s WALL (      38 calls)
+     v_of_rho     :     34.18s CPU     39.66s WALL (      39 calls)
+     newd         :     21.07s CPU     23.42s WALL (      39 calls)
+     PAW_pot      :     26.22s CPU     29.24s WALL (      39 calls)
+     mix_rho      :      5.72s CPU      6.84s WALL (      38 calls)
+
+     Called by c_bands:
+     init_us_2    :     28.75s CPU     32.55s WALL (    1617 calls)
+     cegterg      :   3653.31s CPU   4062.61s WALL (     798 calls)
+
+     Called by *egterg:
+     cdiaghg      :     40.78s CPU     45.16s WALL (    2431 calls)
+     h_psi        :   1920.51s CPU   2161.19s WALL (    2452 calls)
+     s_psi        :    462.28s CPU    508.87s WALL (    2452 calls)
+     g_psi        :      2.74s CPU      3.06s WALL (    1633 calls)
+
+     Called by h_psi:
+     h_psi:calbec :    720.89s CPU    802.22s WALL (    2452 calls)
+     vloc_psi     :    662.30s CPU    756.01s WALL (    2452 calls)
+     add_vuspsi   :    529.28s CPU    593.87s WALL (    2452 calls)
+
+     General routines
+     calbec       :   1000.97s CPU   1106.33s WALL (    3250 calls)
+     fft          :     20.23s CPU     23.29s WALL (     969 calls)
+     ffts         :      2.35s CPU      2.66s WALL (     915 calls)
+     fftw         :    560.25s CPU    632.34s WALL (  330050 calls)
+     interpolate  :      2.81s CPU      3.35s WALL (      78 calls)
+
+     Parallel routines
+
+     PWSCF        :      1h19m CPU      1h28m WALL
+
+
+   This run was terminated on:   3:10:13  29Nov2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DENORMAL
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DENORMAL
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DENORMAL
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DENORMAL
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DENORMAL
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DENORMAL
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DENORMAL
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DENORMAL
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DENORMAL
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DENORMAL
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DENORMAL
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DENORMAL

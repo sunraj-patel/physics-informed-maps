@@ -1,0 +1,19 @@
+&control
+  calculation='scf', prefix="Nc", outdir="./tmp_Nc", pseudo_dir='/scratch/sunrajp23/refs_dec2026/pseudo',
+  tprnfor=.true., tstress=.true., forc_conv_thr=1.0d-4, etot_conv_thr=1.0d-6 
+/
+&system
+  ibrav=0, nat=1, ntyp=1, ecutwfc=70.0, ecutrho=280.0, nspin=2, occupations='fixed', tot_magnetization=3, nosym=.true., nbnd=16
+/
+&electrons
+  conv_thr=1.0d-8, mixing_beta=0.3, diagonalization="cg", electron_maxstep=400
+/
+ATOMIC_SPECIES
+ N 14.007 N.pbesol-n-kjpaw_psl.1.0.0.UPF
+CELL_PARAMETERS angstrom
+ 12.0 0.0 0.0
+ 0.0 12.0 0.0
+ 0.0 0.0 12.0
+ATOMIC_POSITIONS angstrom
+ N 0.0 0.0 0.0
+K_POINTS gamma

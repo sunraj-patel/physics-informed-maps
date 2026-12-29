@@ -1,0 +1,6 @@
+&DOS
+  prefix='Mn3N2'
+  outdir='/scratch/sunraj/dos_set/Mn3N2/tmp/'
+  fildos='Mn3N2.dos'
+  Emin=-60.0, Emax=60.0, DeltaE=0.01
+/
